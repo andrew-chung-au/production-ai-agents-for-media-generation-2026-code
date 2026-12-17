@@ -1,0 +1,16 @@
+{
+  "records": 200,
+  "completed_records": 25,
+  "outcome": "acceptance_rate_below_minimum",
+  "job_ids": [
+    "aijob-e00gzs4ep6y2nrb9n2"
+  ],
+  "peak_parallel_jobs": 1,
+  "actual_wall_min": 6.7,
+  "total_cost_usd": 0.0975,
+  "accepted_illustrations": 5,
+  "reviewed_illustrations": 25,
+  "completed_before_interruption": [],
+  "generated_on_resume": [],
+  "regenerated_count": 0
+}

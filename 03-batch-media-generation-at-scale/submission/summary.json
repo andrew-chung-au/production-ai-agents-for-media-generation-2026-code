@@ -1,0 +1,51 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "completed",
+  "job_ids": [
+    "aijob-e00zhvcjmz1ar0h2n5",
+    "aijob-e00kcpkjpgzwtgn193",
+    "aijob-e00s1vf5xgv1kt48rk",
+    "aijob-e00b7r7w24ppxn5j1g",
+    "aijob-e00qw9kr0e6pe8sz8c",
+    "aijob-e00zkpjpeqwdj7p0sz",
+    "aijob-e00rbvcr8q8at5cjv1",
+    "aijob-e00cmqedbje7w1202t",
+    "aijob-e00g3gpz1mbwqm0247"
+  ],
+  "peak_parallel_jobs": 1,
+  "actual_wall_min": 73.5,
+  "total_cost_usd": 0.9069,
+  "accepted_illustrations": 93,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": [
+    "riverbank-01",
+    "riverbank-02",
+    "riverbank-03",
+    "riverbank-04",
+    "riverbank-05"
+  ],
+  "generated_on_resume": [
+    "riverbank-06",
+    "riverbank-07",
+    "riverbank-08",
+    "riverbank-09",
+    "riverbank-10",
+    "riverbank-11",
+    "riverbank-12",
+    "riverbank-13",
+    "riverbank-14",
+    "riverbank-15",
+    "riverbank-16",
+    "riverbank-17",
+    "riverbank-18",
+    "riverbank-19",
+    "riverbank-20",
+    "riverbank-21",
+    "riverbank-22",
+    "riverbank-23",
+    "riverbank-24",
+    "riverbank-25"
+  ],
+  "regenerated_count": 0
+}

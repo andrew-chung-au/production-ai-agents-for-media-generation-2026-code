@@ -1,0 +1,435 @@
+{
+  "run_id": "hw3-run1",
+  "bucket_prefix": "runs/03-batch-media-generation-at-scale/hw3-run1",
+  "idea": {
+    "title": "Xenobiology field guide, Volume 2",
+    "style": "Scientific expedition field-guide plate, ink outline with muted watercolor, muted twilight palette with copper and teal accents, specimen centered on aged parchment, full body, side view, no text, no labels",
+    "chapters": {
+      "group-01": "canopy",
+      "group-02": "trunk and bark",
+      "group-03": "understory",
+      "group-04": "stream",
+      "group-05": "riverbank",
+      "group-06": "leaf litter",
+      "group-07": "soil",
+      "group-08": "forest trail"
+    },
+    "chapter_instructions": "You write one chapter of Volume 2 of a xenobiology field guide to a forest in permanent dusk. Each chapter covers one layer of the forest. Write 25 invented animal species that live in the given layer, each solving a different problem there: vary diet, body plan, size and behaviour (grazers, filter feeders, ambushers, gliders, burrowers, scavengers, pollinators, climbers, parasites, swarms, and more). Adapt them to the dusk where it fits: glow organs, enlarged eyes, pale colouring. Don't repeat the Volume 1 species listed in the request.\n\nFor each species:\n- label: 2 or 3 lowercase words joined by hyphens, naming its niche, like the Volume 1 labels.\n- subject: one sentence like the Volume 1 subjects, describing the body, the most distinctive trait, and where the animal is and what it is doing. No style words, no people, no text.\n- feature: the most distinctive visible trait, as a short phrase.",
+    "writer_model": "zai-org/GLM-5.3-Flash"
+  },
+  "rates": {
+    "spot_usd_per_hour": 0.85,
+    "judge_usd_per_million": {
+      "input_per_m": 0.1,
+      "output_per_m": 0.3
+    },
+    "judge_model": "google/gemma-3-27b-it"
+  },
+  "limits": {
+    "budget_usd": 3.0,
+    "deadline_minutes": 120,
+    "min_acceptance": 0.4,
+    "min_reviewed": 25
+  },
+  "cost": {
+    "gpu_usd": 0.0953,
+    "judge_usd": 0.0022
+  },
+  "jobs": [
+    {
+      "id": "aijob-e00gzs4ep6y2nrb9n2",
+      "label": "group-01",
+      "state": "COMPLETED",
+      "created": "2026-12-16T20:20:38.902255Z",
+      "finished": "2026-12-16T20:27:22.446368686Z",
+      "observed": "2026-12-16T20:27:33.027911+00:00",
+      "elapsed_s": 403.5
+    }
+  ],
+  "interruption": {
+    "group": "group-05",
+    "before_resume": {},
+    "originals_unchanged": true,
+    "drawn_on_resume": [],
+    "regenerated_ids": []
+  },
+  "reviews": [
+    {
+      "id": "canopy-02",
+      "name": "nectar-hanger",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 568,
+      "tokens_out": 16,
+      "image_sha256": "a2c52332bd7f209000a1d22f029a67e905ed91f9c91ef7e0e6dc4dc146a6cb1e",
+      "reasons": [],
+      "fix": ""
+    },
+    {
+      "id": "canopy-03",
+      "name": "fruit-cracker",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 571,
+      "tokens_out": 157,
+      "image_sha256": "59f53283124a7c9af5caa3a0e6b7d78bfe8f9ec488bfa75bf42eca1043c1088b",
+      "reasons": [
+        "The animal does not have paired lever jaws, it has a standard beak.",
+        "The animal is not splitting a hard-shelled fruit with a downward snap, it is simply holding it.",
+        "The chest shield is present, but it is not clearly 'ridged' as specified in the brief."
+      ],
+      "fix": "Revise the prompt to emphasize the lever jaw mechanism and the action of splitting the fruit. Add 'clearly ridged' to the description of the chest shield. For example: 'Field-guide plate: A crow-sized granivore with clearly visible paired lever jaws actively splitting a hard-shelled fruit in a branch fork with a downward snap. The animal has a ridged chest shield...'"
+    },
+    {
+      "id": "canopy-04",
+      "name": "sap-tapper",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 562,
+      "tokens_out": 129,
+      "image_sha256": "f233be814e999d95009cadded294cba62baf130dc8ae50b1b0b4752bfca12c15",
+      "reasons": [
+        "There is lettering and a logo visible in the bottom right corner of the image.",
+        "The image does not clearly show a barbed tongue or chisel bill - these features are not prominent enough to be certain.",
+        "The background is not a lattice of sap wells cut along a smooth upper limb, but a wooden lattice."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no markings, signatures, or logos' and emphasize the need for a clearly visible chisel bill and barbed tongue. Also, specify the background as 'a lattice of sap wells cut along a smooth upper limb'."
+    },
+    {
+      "id": "canopy-01",
+      "name": "bark-gleaner",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-01/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 570,
+      "tokens_out": 149,
+      "image_sha256": "352f3862f245b77b806a001eb017f4b9e991a01107a16f5bbdf2b9e91a76c176",
+      "reasons": [
+        "The animal depicted is a squirrel, not an invented hexapod with a probing snout and mirrored eyes.",
+        "The animal is not spiraling head-down around a copper-barked trunk.",
+        "The animal is not tweezing scale insects from crevices.",
+        "There is a signature/initials visible on the image, which is a form of lettering/labeling."
+      ],
+      "fix": "Rewrite the prompt to explicitly state the animal must be a hexapod (six legs) with a curved probing snout and mirrored eyes, and emphasize the spiraling action around a copper-barked trunk while feeding on insects. Add 'no signatures' to the 'Must not show' list."
+    },
+    {
+      "id": "canopy-06",
+      "name": "wind-filterer",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-06/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 571,
+      "tokens_out": 26,
+      "image_sha256": "36955814050a3a8f3310f174d68a10406d8d5c5d8795e9661c23ffaff3363ca7",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-05",
+      "name": "moss-scraper",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-05/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 569,
+      "tokens_out": 161,
+      "image_sha256": "e8084db082a651ff031c32592410b9d2bd1cf7c8a16b021ef9d4269e6a57e885",
+      "reasons": [
+        "The animal is depicted on grass, not a broad horizontal limb as requested in the prompt.",
+        "The animal appears to be a badger, rather than an invented animal with a spoon-shaped lower jaw. While it *has* a spoon-shaped jaw, the overall animal is too recognizable.",
+        "The background is too vibrant and doesn't match the 'muted twilight palette with copper and teal accents' request."
+      ],
+      "fix": "Revise the prompt to emphasize the invented nature of the animal and its unique features. Specifically add 'unusual anatomy' and 'not a badger'. Add 'on a broad horizontal limb covered in epiphytes' to the prompt. Add 'muted twilight palette with copper and teal accents' to the prompt."
+    },
+    {
+      "id": "canopy-08",
+      "name": "vine-snare",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 572,
+      "tokens_out": 82,
+      "image_sha256": "e61b3ad96578050d3821f5474c030780509e6cb1b487a87598b33af76a060579",
+      "reasons": [
+        "There is illegible text at the bottom of the image.",
+        "The animal's tongue lure is not clearly leaf-shaped."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no markings or text of any kind' and emphasize the leaf shape of the lure: 'a clearly defined leaf-shaped lure at its tongue tip'."
+    },
+    {
+      "id": "canopy-09",
+      "name": "twig-angler",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 571,
+      "tokens_out": 115,
+      "image_sha256": "14a3999f32a4bd59ed6269851ae628ae4eebe4e8abce8aa562ec2a9503715fab",
+      "reasons": [
+        "The animal is hanging by what appears to be a hook and string, not a twig as requested. The animal is also not in a side view, but is facing forward.",
+        "The animal does not have folded claw arms as requested."
+      ],
+      "fix": "Revise the prompt to specifically state the animal is hanging from a bare twig, and to ensure a clear side view with folded claw arms.  Add 'hanging from a bare twig' to the prompt and 'side view' to reinforce that requirement."
+    },
+    {
+      "id": "canopy-07",
+      "name": "silk-netter",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 566,
+      "tokens_out": 125,
+      "image_sha256": "d4b3e915d6dece15858169bbedf06d9d122446434c76ed46b2077a5c54815b67",
+      "reasons": [
+        "There is illegible text in the bottom left corner of the image.",
+        "The animal is not clearly shown in side view - it's mostly obscured by the net.",
+        "The animal's limbs do not appear to be spool-tipped."
+      ],
+      "fix": "Revise the prompt to explicitly state 'clear side view' and 'distinct spool-tipped limbs'. Add 'no handwriting' to the 'Must not show' list.  Consider adjusting the composition to better showcase the animal's full body in profile, perhaps with the net partially transparent."
+    },
+    {
+      "id": "canopy-11",
+      "name": "brood-mimic",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 569,
+      "tokens_out": 93,
+      "image_sha256": "e75c830259bfdb7444586ef19815e9e6c9c3bf9cb25dc5e72bcda63e5249e0f0",
+      "reasons": [
+        "There is readable text and lettering present in the image (bottom left and right corners).",
+        "The animal does not have copied throat markings as described in the prompt."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no markings of any kind' to avoid any text or lettering being generated. Add 'with throat markings resembling a speckled pattern' to ensure the animal has the required markings."
+    },
+    {
+      "id": "canopy-10",
+      "name": "nest-tunneler",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 568,
+      "tokens_out": 99,
+      "image_sha256": "3cc674acde1abd2299af20a9340e13773d79d8b4c323cd79789c1fecc5bb3d64",
+      "reasons": [
+        "The animal has visible eyes, which could be interpreted as a 'face'.",
+        "There are small signatures/initials visible in the bottom left and right corners, which could be considered lettering or labels."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no eyes' or 'eyes should be minimal/unfocused'. Add 'no signatures' or 'no markings' to the 'must not show' list."
+    },
+    {
+      "id": "canopy-13",
+      "name": "gall-injector",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-13/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 570,
+      "tokens_out": 26,
+      "image_sha256": "f589b2aa5cc85844496c3b678274f229b10669cf33a068833ca572cdf8f0cc31",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "canopy-12",
+      "name": "pelt-clinger",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 569,
+      "tokens_out": 152,
+      "image_sha256": "d4c74af52e698f01d894aae3ac766d3d606b669ad8966b247ce7043a75ad86eb",
+      "reasons": [
+        "There is lettering/a logo in the top left and bottom right corners of the image.",
+        "The animal does not appear to be 'buried in the neck fur of a passing moss-scraper and raking loose skin flakes'. It's just lying on a surface.",
+        "The description mentions 'pale plates' but the animal is mostly teal in color."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no logos, no watermarks, no signatures'. Add 'The animal is partially obscured by the fur of a large, unseen creature, and is using paired appendages to scrape at the fur'. Add 'The animal has pale, bone-like plates interspersed with the teal coloration'."
+    },
+    {
+      "id": "canopy-15",
+      "name": "gap-pouncer",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-15/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 568,
+      "tokens_out": 91,
+      "image_sha256": "3a9d280736a523a5da7fd686cdf6bb8618b3588154a474b833122ce7e18bf675",
+      "reasons": [
+        "There is lettering/text in the bottom left corner of the image.",
+        "The animal's footpads are not clearly fringed."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no markings or signatures' and emphasize the need for clearly visible fringed footpads on the animal. Consider adding 'clearly defined' before 'fringed footpads' to reinforce the requirement."
+    },
+    {
+      "id": "canopy-14",
+      "name": "swarm-bridger",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 569,
+      "tokens_out": 118,
+      "image_sha256": "2a3efd72df10314331090699d6931fb36a2b3124e348f6ff7fc35071276ee7a8",
+      "reasons": [
+        "There is readable text and lettering present in the image.",
+        "The image does not appear to be a side view of a single specimen, but rather a complex scene with multiple creatures and structures.",
+        "The background is too complex and doesn't resemble aged parchment."
+      ],
+      "fix": "Revise the prompt to explicitly state 'single specimen' and 'aged parchment background'. Add 'no text, no lettering' to the 'Must not show' list. Emphasize the need for a clear side view of the animal."
+    },
+    {
+      "id": "canopy-16",
+      "name": "fork-scavenger",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 573,
+      "tokens_out": 114,
+      "image_sha256": "b8d44df697a2fd4f83c7e0e708d370fb81365f7374af6f40b6b81dd681675474",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is lettering and therefore violates the 'Must not show' rule.",
+        "The carcass appears to be a small animal, which could be interpreted as a 'pilferer' and therefore violates the 'Must not show' rule."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' and 'no other animals'. Also, emphasize the 'invented animal' aspect to ensure the carcass is not recognizable as any existing creature."
+    },
+    {
+      "id": "canopy-17",
+      "name": "rosette-diver",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-17/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 569,
+      "tokens_out": 127,
+      "image_sha256": "3af4ac0d4967959539fa646cc2aa201fee5e14742f0c5cb1fbaa19f28fe9ae0f",
+      "reasons": [
+        "There is lettering/a logo in the bottom left corner.",
+        "The animal is salamander-like, but the prompt asks for suction toe discs which are not clearly visible.",
+        "The prompt asks for a muted twilight palette with copper and teal accents, but the image is predominantly teal with little copper."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures or watermarks'. Add 'clearly visible suction toe discs' to the 'Must show' list. Add 'muted twilight palette with copper and teal accents' to the 'Must show' list."
+    },
+    {
+      "id": "canopy-20",
+      "name": "larder-hoarder",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 570,
+      "tokens_out": 26,
+      "image_sha256": "7f7af98b72250956b144d046aa67c8ec953f3879ce902c0427639c9463d752eb",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-21",
+      "name": "bloom-crawler",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 573,
+      "tokens_out": 26,
+      "image_sha256": "214bc2e998b8c267e0dc5fde77474c551de59982e62e42278e9342d6dc0d45e9",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-18",
+      "name": "dew-comber",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-18/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 571,
+      "tokens_out": 124,
+      "image_sha256": "5d03201b2043c8fd71c8d7355b0dd1c8f35ed33e33500b6c9b63f867ae940a87",
+      "reasons": [
+        "The spines are not clearly grooved for dew collection.",
+        "The background is not aged parchment.",
+        "There are two animals shown, the prompt asked for one.",
+        "The view is not strictly side view, it's angled.",
+        "There is a small signature/logo visible in the bottom right corner."
+      ],
+      "fix": "Refine the prompt to emphasize the grooved spines and parchment background. Add 'single animal' to the prompt. Specify 'strict side view'. Add 'no signatures or logos' to the 'must not show' list."
+    },
+    {
+      "id": "canopy-19",
+      "name": "burl-farmer",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 566,
+      "tokens_out": 144,
+      "image_sha256": "e41f7cc8b5f592474075f982176c2a4dfba09b3f0ee16ebbdfaf6ebeac7e40e0",
+      "reasons": [
+        "The illustration shows a person, specifically a colonial farmer, which is explicitly forbidden in the 'Must not show' section.",
+        "There is readable text and lettering present in the illustration, violating the 'Must not show' requirement.",
+        "The animal described is not present; instead, a human is depicted."
+      ],
+      "fix": "Rewrite the prompt to emphasize the invented animal and remove any mention of people or humanoids. Specifically, replace 'colonial farmer' with a detailed description of the invented animal, including its physical characteristics and behavior related to hauling leaf fragments. Reiterate 'no text, lettering, labels or logos' to ensure the AI understands this constraint."
+    },
+    {
+      "id": "canopy-23",
+      "name": "thread-drifter",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 566,
+      "tokens_out": 77,
+      "image_sha256": "82a1aefaf51572dc5f29e8c7821f73ed20d7ec17d7b69d08e889ea3f790bbb5d",
+      "reasons": [
+        "There are lines and measurements on the image that appear as labels.",
+        "The animal appears to have a face."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no lines, measurements, or facial features'. Emphasize the 'invented animal' aspect to avoid any resemblance to known creatures with faces."
+    },
+    {
+      "id": "canopy-22",
+      "name": "bark-drummer",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 565,
+      "tokens_out": 123,
+      "image_sha256": "7a27ecb89cef5b4fb84ece331ac472b4cd7778ca91e23cbbafe60d082c776211",
+      "reasons": [
+        "The animal depicted is too similar to a gorilla, not an invented animal.",
+        "The animal is not pounding a resonant knot of copper bark.",
+        "There is a signature/logo in the bottom right corner.",
+        "The animal is not shown in a side view, it's a front-facing pose."
+      ],
+      "fix": "Revise the prompt to emphasize a more unique, invented animal design, specifically requesting a side view pose and the animal interacting with a copper bark drum. Add 'no signature' to the 'Must not show' list."
+    },
+    {
+      "id": "canopy-24",
+      "name": "flash-swarmer",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 567,
+      "tokens_out": 131,
+      "image_sha256": "f323cb0caaf68436bde4f9bfd65fa34db5edab64dffbf009f71e0b6c7e7bd47a",
+      "reasons": [
+        "The animal is shown from the front, not in side view as requested.",
+        "The animal does not have 'paired tail-lamps' or synchronized pulses - it has a single light.",
+        "There is a lot of unreadable text and lettering on the parchment, which the prompt specifically asked to avoid."
+      ],
+      "fix": "Revise the prompt to explicitly state 'side view' and 'paired tail-lamps with synchronized pulses'. Add 'no writing' or 'no text elements' to the 'Must not show' list to reinforce the requirement for a clean plate without labels or markings."
+    },
+    {
+      "id": "canopy-25",
+      "name": "leaf-sailor",
+      "job_id": "aijob-e00gzs4ep6y2nrb9n2",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run1/group-01/cards/canopy-25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 571,
+      "tokens_out": 186,
+      "image_sha256": "fda81254b35041fdac50dd1f839671b83c61aaaed8b203bc38d5f52293e8c33c",
+      "reasons": [
+        "The animal is *shaped* like a leaf, rather than being an animal *with* rib-spread sail membranes. It's not clear it's an animal at all, and doesn't appear long-bodied. It's not launching or coasting, and the background is missing.",
+        "The animal is not clearly shown in side view - it's more of a profile that blends into the leaf shape.",
+        "The animal is not centered on the parchment."
+      ],
+      "fix": "Revise the prompt to emphasize a distinct animal form *using* leaf-like membranes for gliding, not *being* a leaf. Specify a more traditional animal body shape (long-bodied) and a clear side view. Add 'trees' and 'twilight' to the prompt to ensure the background is present. Add 'centered' to the prompt."
+    }
+  ]
+}

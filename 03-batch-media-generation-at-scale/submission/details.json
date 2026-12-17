@@ -1,0 +1,3007 @@
+{
+  "run_id": "hw3-run3",
+  "bucket_prefix": "runs/03-batch-media-generation-at-scale/hw3-run3",
+  "idea": {
+    "title": "Xenobiology field guide, Volume 2",
+    "style": "Field-guide plate, ink outline with muted watercolor, muted twilight palette with copper and teal accents, specimen centered on blank unmarked aged parchment with clean empty margins, full body, side view",
+    "style_homework_1": "Scientific expedition field-guide plate, ink outline with muted watercolor, muted twilight palette with copper and teal accents, specimen centered on aged parchment, full body, side view, no text, no labels",
+    "chapters": {
+      "group-01": "canopy",
+      "group-02": "trunk and bark",
+      "group-03": "understory",
+      "group-04": "stream",
+      "group-05": "riverbank",
+      "group-06": "leaf litter",
+      "group-07": "soil",
+      "group-08": "forest trail"
+    },
+    "chapter_instructions": "You write one chapter of Volume 2 of a xenobiology field guide to a forest in permanent dusk. Each chapter covers one layer of the forest. Write 25 invented animal species that live in the given layer, each solving a different problem there: vary diet, body plan, size and behaviour (grazers, filter feeders, ambushers, gliders, burrowers, scavengers, pollinators, climbers, parasites, swarms, and more). Adapt them to the dusk where it fits: glow organs, enlarged eyes, pale colouring. Don't repeat the Volume 1 species listed in the request.\n\nFor each species:\n- label: 2 or 3 lowercase words joined by hyphens, naming its niche, like the Volume 1 labels.\n- subject: one sentence of at most 25 words, like the Volume 1 subjects: an invented body plan (number of legs, body shape, covering), the distinctive trait, and a simple side-on pose with a short setting, such as 'standing on a mossy branch' or 'crouched on a riverbank stone'.\n- feature: the distinctive trait: a body part in 1 to 4 words with at most one plain adjective, large and visible at a glance in a small drawing of the whole animal, such as 'neck frill', 'tail sucker disc', 'glowing belly stripe' or 'hooked bill'. Not eye colour, texture, sound or behaviour, and no stacked adjectives ('tightly coiled', 'enormous folded').\n\nEach subject shows exactly one animal, alone, in full view from the side, with nothing in front of any part of its body (no leaves, branches or coils hiding it). Never write actions or scenes (feeding on prey, carrying, attacking, swarming, inside another animal), other animals, people, carcasses, comparisons to real animals ('squirrel-sized', 'like a badger'), real animal names, style words, or text.",
+    "writer_model": "zai-org/GLM-5.3-Flash"
+  },
+  "rates": {
+    "spot_usd_per_hour": 0.85,
+    "judge_usd_per_million": {
+      "input_per_m": 0.1,
+      "output_per_m": 0.3
+    },
+    "judge_model": "google/gemma-3-27b-it"
+  },
+  "limits": {
+    "budget_usd": 3.0,
+    "deadline_minutes": 120,
+    "min_acceptance": 0.2,
+    "min_reviewed": 25
+  },
+  "calibration": {
+    "run": "hw3-run2",
+    "plates": 25,
+    "judge_pass": 10,
+    "agrees_with_me": 15,
+    "my_verdicts": {
+      "canopy-01": "PASS",
+      "canopy-02": "PASS",
+      "canopy-03": "PASS",
+      "canopy-04": "PASS",
+      "canopy-05": "PASS",
+      "canopy-06": "PASS",
+      "canopy-07": "PASS",
+      "canopy-08": "PASS",
+      "canopy-09": "PASS",
+      "canopy-10": "RETRY",
+      "canopy-11": "PASS",
+      "canopy-12": "PASS",
+      "canopy-13": "RETRY",
+      "canopy-14": "PASS",
+      "canopy-15": "RETRY",
+      "canopy-16": "PASS",
+      "canopy-17": "PASS",
+      "canopy-18": "?",
+      "canopy-19": "PASS",
+      "canopy-20": "RETRY",
+      "canopy-21": "RETRY",
+      "canopy-22": "PASS",
+      "canopy-23": "PASS",
+      "canopy-24": "PASS",
+      "canopy-25": "PASS"
+    },
+    "judge_verdicts": {
+      "canopy-01": "RETRY",
+      "canopy-02": "RETRY",
+      "canopy-03": "PASS",
+      "canopy-04": "RETRY",
+      "canopy-05": "RETRY",
+      "canopy-06": "PASS",
+      "canopy-07": "PASS",
+      "canopy-08": "RETRY",
+      "canopy-09": "RETRY",
+      "canopy-10": "RETRY",
+      "canopy-11": "PASS",
+      "canopy-12": "RETRY",
+      "canopy-13": "RETRY",
+      "canopy-14": "RETRY",
+      "canopy-15": "RETRY",
+      "canopy-16": "PASS",
+      "canopy-17": "PASS",
+      "canopy-18": "RETRY",
+      "canopy-19": "PASS",
+      "canopy-20": "RETRY",
+      "canopy-21": "RETRY",
+      "canopy-22": "PASS",
+      "canopy-23": "PASS",
+      "canopy-24": "RETRY",
+      "canopy-25": "PASS"
+    }
+  },
+  "cost": {
+    "gpu_usd": 0.8909,
+    "judge_usd": 0.016
+  },
+  "jobs": [
+    {
+      "id": "aijob-e00zhvcjmz1ar0h2n5",
+      "label": "group-01",
+      "state": "COMPLETED",
+      "created": "2026-12-16T23:39:05.771815Z",
+      "finished": "2026-12-16T23:45:51.304365319Z",
+      "observed": "2026-12-16T23:46:11.362690+00:00",
+      "elapsed_s": 405.5
+    },
+    {
+      "id": "aijob-e00kcpkjpgzwtgn193",
+      "label": "group-02",
+      "state": "COMPLETED",
+      "created": "2026-12-16T23:47:06.892344Z",
+      "finished": "2026-12-16T23:54:11.555232763Z",
+      "observed": "2026-12-16T23:54:29.601600+00:00",
+      "elapsed_s": 424.7
+    },
+    {
+      "id": "aijob-e00s1vf5xgv1kt48rk",
+      "label": "group-03",
+      "state": "COMPLETED",
+      "created": "2026-12-16T23:55:32.145828Z",
+      "finished": "2026-12-17T00:02:24.820950194Z",
+      "observed": "2026-12-17T00:02:40.509498+00:00",
+      "elapsed_s": 412.7
+    },
+    {
+      "id": "aijob-e00b7r7w24ppxn5j1g",
+      "label": "group-04",
+      "state": "COMPLETED",
+      "created": "2026-12-17T00:04:10.652392Z",
+      "finished": "2026-12-17T00:10:57.237107572Z",
+      "observed": "2026-12-17T00:11:17.706537+00:00",
+      "elapsed_s": 406.6
+    },
+    {
+      "id": "aijob-e00qw9kr0e6pe8sz8c",
+      "label": "group-05",
+      "state": "CANCELLED",
+      "created": "2026-12-17T00:12:53.312354Z",
+      "finished": "2026-12-17T00:21:01.853888+00:00",
+      "observed": "2026-12-17T00:21:11.187867+00:00",
+      "elapsed_s": 488.5
+    },
+    {
+      "id": "aijob-e00zkpjpeqwdj7p0sz",
+      "label": "group-05-resume",
+      "state": "COMPLETED",
+      "created": "2026-12-17T00:21:12.993339Z",
+      "finished": "2026-12-17T00:27:56.057211215Z",
+      "observed": "2026-12-17T00:28:01.840930+00:00",
+      "elapsed_s": 403.1
+    },
+    {
+      "id": "aijob-e00rbvcr8q8at5cjv1",
+      "label": "group-06",
+      "state": "COMPLETED",
+      "created": "2026-12-17T00:29:03.366520Z",
+      "finished": "2026-12-17T00:35:51.852841740Z",
+      "observed": "2026-12-17T00:36:10.800015+00:00",
+      "elapsed_s": 408.5
+    },
+    {
+      "id": "aijob-e00cmqedbje7w1202t",
+      "label": "group-07",
+      "state": "COMPLETED",
+      "created": "2026-12-17T00:37:08.612961Z",
+      "finished": "2026-12-17T00:43:55.227860246Z",
+      "observed": "2026-12-17T00:44:14.001693+00:00",
+      "elapsed_s": 406.6
+    },
+    {
+      "id": "aijob-e00g3gpz1mbwqm0247",
+      "label": "group-08",
+      "state": "COMPLETED",
+      "created": "2026-12-17T00:45:38.698043Z",
+      "finished": "2026-12-17T00:52:35.628214359Z",
+      "observed": "2026-12-17T00:52:44.349397+00:00",
+      "elapsed_s": 416.9
+    }
+  ],
+  "interruption": {
+    "group": "group-05",
+    "before_resume": {
+      "riverbank-01": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-01/illustration.png",
+        "sha256": "1e9d672e3a5ab51f74a3e29b82aad7168bba0ec06910bb0ce23adf10f13c290c",
+        "last_modified": "2026-12-17T00:19:18+00:00"
+      },
+      "riverbank-02": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-02/illustration.png",
+        "sha256": "32853191dc97e47bb8514e3708338af76dc38da58cba9f60dbc1d16f8d68c614",
+        "last_modified": "2026-12-17T00:19:19+00:00"
+      },
+      "riverbank-03": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-03/illustration.png",
+        "sha256": "2587e8e549afbd1e27196b21cc5a67b843ea8a9f6a0a974478e99dfc1ea482e3",
+        "last_modified": "2026-12-17T00:19:20+00:00"
+      },
+      "riverbank-04": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-04/illustration.png",
+        "sha256": "a836285a7981e7bf8efe5bae789eef6f7e78ab709858df2353876ed0b387d435",
+        "last_modified": "2026-12-17T00:19:21+00:00"
+      },
+      "riverbank-05": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-05/illustration.png",
+        "sha256": "e0514fd6136012b2bf352409054fdc817d32452701faf5709cd689263711fbcf",
+        "last_modified": "2026-12-17T00:19:22+00:00"
+      }
+    },
+    "originals_unchanged": true,
+    "drawn_on_resume": [
+      "riverbank-06",
+      "riverbank-07",
+      "riverbank-08",
+      "riverbank-09",
+      "riverbank-10",
+      "riverbank-11",
+      "riverbank-12",
+      "riverbank-13",
+      "riverbank-14",
+      "riverbank-15",
+      "riverbank-16",
+      "riverbank-17",
+      "riverbank-18",
+      "riverbank-19",
+      "riverbank-20",
+      "riverbank-21",
+      "riverbank-22",
+      "riverbank-23",
+      "riverbank-24",
+      "riverbank-25"
+    ],
+    "regenerated_ids": []
+  },
+  "reviews": [
+    {
+      "id": "canopy-04",
+      "name": "nectar-thief",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "fdd6d402d3ea254b0bf8e22a588e732310fec7d2127756379e5591ecc1c552c1",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-03",
+      "name": "mist-filterer",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "b999b14d9b05c2528bb21940866e6d44185333c2290d708b610ad8f0a9c7be13",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-02",
+      "name": "lichen-grazer",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "dff0b39348f3519f5bc4b5c584ecd4b142f6cd6caaecedb7a6b62484fca9cf78",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-01",
+      "name": "crown-grazer",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-01/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 102,
+      "image_sha256": "53d3cc23f525da61d74cf43a55cb6bf52f3d2dd8d95a0c6e17647a15b58a9b16",
+      "reasons": [
+        "The 'something that reads as broad foot pads' is not clearly visible. The feet are thin and pointed, not broad.",
+        "There are clearly readable words at the bottom of the image, violating the 'Must not show' condition."
+      ],
+      "fix": "Revise the prompt to specifically request broad, flat foot pads on the creature. Add 'no text' to the 'Must not show' list to reinforce the exclusion of readable words."
+    },
+    {
+      "id": "canopy-08",
+      "name": "branch-ambusher",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "11fbbda2f485005ec65500b4f50dd89280c2ae9b10fa7581eba1a3a0710dcb64",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "canopy-07",
+      "name": "sap-driller",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 152,
+      "image_sha256": "4a2ecd530492bafd16806d6114a2cd7eb6ca9655360e7ecb3a30c80056235347",
+      "reasons": [
+        "The 'needle snout' is not clearly visible; the head is very small and indistinct, and doesn't read as a snout. It's more of a general head shape.",
+        "While the creature is invented, it strongly resembles an insect, specifically a grasshopper or stick insect. It lacks enough unique features to feel truly alien or novel."
+      ],
+      "fix": "Revise the prompt to emphasize a more distinct and prominent 'needle snout' - perhaps specifying its length, shape, and position on the head. Also, add details to the creature's anatomy to make it less insect-like and more unique. Consider adding features like unusual limbs, skin textures, or sensory organs."
+    },
+    {
+      "id": "canopy-05",
+      "name": "blossom-pollinator",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-05/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 144,
+      "image_sha256": "d3bfc1f7f2c13299f783d7e0ec24e358bcdd9b5f72fc9be4c92c06ed018acdac",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very insect-like and lacks sufficient originality to feel truly invented. It resembles a wasp or bee too closely.",
+        "The 'brush antennae' are very subtle and could be mistaken for legs or other appendages. They need to be more prominent and clearly defined as brush-like."
+      ],
+      "fix": "Revise the prompt to emphasize a more alien or unusual body plan for the creature. Specifically request antennae that are clearly brush-shaped and visually distinct from the legs. Add details that move it further away from insect morphology - perhaps more limbs, different symmetry, or unusual textures."
+    },
+    {
+      "id": "canopy-06",
+      "name": "seed-cracker",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 163,
+      "image_sha256": "7f2e3c378a72e694124a8e60b94f3cd29acea1856620fc3b78ed7fc58cd7ef60",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real animal, strongly resembles a bird and lacks significant unique features to feel truly invented. It doesn't read as having 'wide jaw plates' - the beak is fairly standard.",
+        "The illustration is good quality, but doesn't feel like a 'field guide plate' - it's more of a stylized drawing."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual anatomical features. Specifically request features that deviate significantly from known animal structures. Add 'field guide style illustration, simple background, scientific illustration' to the prompt.  Also, explicitly request the 'wide jaw plates' to be more prominent and less beak-like - perhaps a wider, flatter mouth structure."
+    },
+    {
+      "id": "canopy-12",
+      "name": "colony-raider",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-12/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "678b7d1b7bdbfe74cbe86bc5898410679a067466ca6f742f9dc765b3c22028af",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-10",
+      "name": "parachute-drifter",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 140,
+      "image_sha256": "371e9df7517a8e8f9d1f8f5a5c719b539359eb51efd42ef0f7c82d713f2efd12",
+      "reasons": [
+        "The illustration depicts a human child, not an invented creature.",
+        "The 'pleated skin skirt' is actually clothing on a human.",
+        "The prompt specifically states 'Must not show: people or human faces' which is violated."
+      ],
+      "fix": "Rewrite the prompt to emphasize a non-human creature with unique biological features. For example: 'Illustration of a newly discovered arboreal creature. Must show: a quadrupedal or otherwise non-human creature with a body largely visible, and a frill or skirt-like structure composed of overlapping scales or membranes. Must not show: humans, other creatures, or legible text.'"
+    },
+    {
+      "id": "canopy-09",
+      "name": "glide-hunter",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 184,
+      "image_sha256": "e52cfe88f4933df9cf730b325fd72078ac76afd97e39fc5f3629e4509f437ee4",
+      "reasons": [
+        "The creature, while invented, strongly resembles an airplane. It lacks organic qualities and doesn't read as a believable animal.",
+        "The 'glowing wing tips' are very subtle and could be interpreted as just a color variation rather than luminescence.",
+        "The style is too illustrative and clean for a field guide plate - it lacks the observational quality expected of such an image."
+      ],
+      "fix": "Revise the prompt to emphasize organic forms and animalistic features. Add details like scales, fur, or feathers. Specify a more naturalistic illustration style, like a watercolor or pencil sketch.  Specifically request brighter, more defined glowing effects on the wing tips.  For example: 'Field-guide plate of a bioluminescent, insect-like flying creature, watercolor style, with clearly glowing wing tips. The creature should have a segmented body and visible legs.'"
+    },
+    {
+      "id": "canopy-11",
+      "name": "silk-nester",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 151,
+      "image_sha256": "8d70081c2378c9d4e53d078d28fc26e91aee1781c062189c7f5e88bf62d0d51c",
+      "reasons": [
+        "The 'balloon abdomen' is represented *as* balloons, rather than being part of the creature's anatomy. This is too literal and doesn't read as a natural feature.",
+        "The creature is hanging by a string, which detracts from the 'field guide plate' feel and makes it look staged rather than observed in its natural habitat."
+      ],
+      "fix": "Revise the prompt to specify that the balloon abdomen should be an *integrated part of the creature's body*, perhaps a swollen, gas-filled section. Also, remove the string and depict the creature in a more natural pose, as if it's standing, walking, or otherwise behaving in its environment."
+    },
+    {
+      "id": "canopy-14",
+      "name": "pool-snatcher",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-14/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "a947c6abfa110521e6f9178f94b18d250658b2246b6ff6fcdf1da0b9fb118403",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-13",
+      "name": "scale-parasite",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-13/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 27,
+      "image_sha256": "a01d082b47e5f5975bd96cc28d966201f56613ed91281187b936ca36bc3ced45",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "canopy-15",
+      "name": "gap-hopper",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "c6a7acef04b9e415d653cd15934740094acf718461ca07325121c479c40d1c78",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "canopy-18",
+      "name": "canopy-scavenger",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "133cdf1748008a19f8909418e67ba16883a39299a02b343f4d291e8bdd16d14f",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "canopy-19",
+      "name": "leaf-gleaner",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "9313a2e1fae75c6e4239852632a1e671e77caad5d1d0c3a91e41a8ec7f2b22e0",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "canopy-17",
+      "name": "vine-crosser",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "fa75cf35011fd201739c1e4f7b54519eb3b0b4d78715d879efd1dbe99c89bac9",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "canopy-20",
+      "name": "air-drifter",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "9a4a985e9f1cc45599e9fcea6a5937548f3388974f22cb1408b9010c0125479b",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-16",
+      "name": "echo-hunter",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 135,
+      "image_sha256": "79d055b9abf1141f0b9610bea2c3f053cad0dd742b520f13394a4cafe8c46a03",
+      "reasons": [
+        "The creature is hanging upside down, making it difficult to see 'most of its body'.",
+        "The 'great dish ears' are not clearly visible; it's hard to interpret any part of the creature as ears.",
+        "The creature is somewhat recognisable as a bat, which is a real species."
+      ],
+      "fix": "Revise the prompt to specify a more upright pose for the creature to show more of its body. Emphasize the ear structure in the prompt, perhaps describing their shape, size, and placement. Add 'not resembling any known animal' to the prompt to avoid real species."
+    },
+    {
+      "id": "canopy-21",
+      "name": "bark-mimic",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 59,
+      "image_sha256": "e9df08d54f5938b2f2b7a513cf5ebb88929e9762fca8a40ae2fb56159a796a9b",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The creature is invented, most of its body is visible, and the segmented body has a jagged rim. There are no people, human faces, other creatures, or readable text."
+    },
+    {
+      "id": "canopy-22",
+      "name": "thorn-percher",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 149,
+      "image_sha256": "a871bc11ea50827cdb682a4504024f32fb1c747a8fc1489e2f36c5334776a023",
+      "reasons": [
+        "The creature appears heavily inspired by humanoid armour, making it not entirely 'invented'.",
+        "There are clearly readable words/labels in the top right corner of the image.",
+        "While a 'thorn coat' is present, it's integrated into the armour-like structure and doesn't read as a natural growth."
+      ],
+      "fix": "Revise the prompt to emphasize a more organic, less mechanical appearance for the creature. Specifically request a creature that doesn't resemble armour or humanoid forms. Add 'no text' to the 'must not show' list. Request the thorn coat to be a natural part of the creature's anatomy, not integrated into armour."
+    },
+    {
+      "id": "canopy-23",
+      "name": "moss-burrower",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-23/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "fe396f3d391b8e9cc84dac109f0f6daf92c40ecc8012c26ff5e841a3d94d6eb4",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "canopy-25",
+      "name": "bark-scaler",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 139,
+      "image_sha256": "ab9ce1f13354cb43cb5a63fd5649fce8fcb84a69fe6eef96e52a7d35d8571282",
+      "reasons": [
+        "The 'suction belly' is not clearly visible or readable as such. It's present as a different colouration, but doesn't read as a functional 'suction' feature.",
+        "The illustration style is too reminiscent of a pterosaur, making the creature feel less 'invented' and more like a known species."
+      ],
+      "fix": "Revise the prompt to emphasize a more unusual body plan for the creature, and specifically request a clearly defined, functional-looking 'suction belly' - perhaps with visible rings or textures suggesting adhesion. Also, add 'avoid resemblance to known animals' to the prompt."
+    },
+    {
+      "id": "canopy-24",
+      "name": "fog-catcher",
+      "job_id": "aijob-e00zhvcjmz1ar0h2n5",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-01/cards/canopy-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 173,
+      "image_sha256": "bf2f23c6a63723f8893f3b0372e6f3e7d63ee188e3e3566932950b4b243e6620",
+      "reasons": [
+        "The image depicts a structure resembling a plant or a strange artifact, not a creature. It lacks any biological features that would suggest it's a living being.",
+        "Only a small portion of the 'body' is visible, and it's unclear what constitutes the majority of the creature.",
+        "While there is a sail-like structure, it doesn't read as a 'fog sail' in a biological context. It appears more like a constructed sail."
+      ],
+      "fix": "Revise the prompt to specifically request a creature with identifiable biological features (e.g., limbs, head, body segments) and emphasize the 'fog sail' as an organic part of the creature's anatomy, perhaps a membrane or specialized organ. Add details to suggest a living organism, not an inanimate object."
+    },
+    {
+      "id": "trunk-and-bark-03",
+      "name": "seam-wedge",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "76b99cf6874ade70ba255ab1883f9bbf06e715a5ec498fecce2eeabbae4fddff",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "trunk-and-bark-04",
+      "name": "fork-ambusher",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "f5561ad72ebf23186d75342ffc3fb9ff42404e016057f708f5547b0660223ee8",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-01",
+      "name": "bark-grazer",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 27,
+      "image_sha256": "515b031e0369b1821118a6e7ba5d3a04fde525e84bbe063cda363d3632bc6867",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "trunk-and-bark-05",
+      "name": "trunk-signaler",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 27,
+      "image_sha256": "649cecba81b0164687a875a162b50d5a25e821c445d0d6aea38f1390251f95ce",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "trunk-and-bark-02",
+      "name": "sap-tapper",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-02/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 161,
+      "image_sha256": "379f0f75595043597d0517587551d5e8a535b5d0dc064da56eb6c7699703ec76",
+      "reasons": [
+        "The 'needle rostrum' is very subtle and could easily be mistaken for antennae or other sensory organs. It needs to be more prominent and clearly defined as a piercing/probing structure.",
+        "While the creature isn't a *recognisable* real species, it's very insect-like and lacks enough unique features to feel truly invented. It reads as a heavily modified beetle rather than something entirely new."
+      ],
+      "fix": "Revise the prompt to emphasize a more distinct and obvious needle-like rostrum. Also, add constraints to the prompt to encourage a more alien or unusual body plan, moving away from typical insect morphology. For example, specify a different number of limbs, unusual symmetry, or a different type of external covering."
+    },
+    {
+      "id": "trunk-and-bark-07",
+      "name": "lure-hanger",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-07/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "af57511370354b1eb4d27bf6619b1f10e3489ae08dfd00a1e98fe48ad1c08d2c",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-06",
+      "name": "bark-sifter",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-06/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "98a07434943979c4d0d280e8f889d11568d9a9fc34bf041d7044b52a84696953",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-09",
+      "name": "fork-skimmer",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "6be6ba5d7f62ae200a7aad18ad1946ddbf2cec6c80cd837cf5efa323188fa16e",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "trunk-and-bark-08",
+      "name": "underbark-ribbon",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 98,
+      "image_sha256": "71bbd1ed9ac68ae2d3a1d868547d96243f2ea2f6c514211363a638b4bbe913c0",
+      "reasons": [
+        "There are two creatures visible, not one.",
+        "The 'sucker rows' are not clearly visible - they appear more like fleshy protrusions or gills than suckers."
+      ],
+      "fix": "Revise the prompt to explicitly state 'only one creature' and to request 'distinct rows of sucker-like appendages' along the body. Consider adding 'clearly defined' before 'sucker rows' to emphasize the need for visibility."
+    },
+    {
+      "id": "trunk-and-bark-11",
+      "name": "spiral-climber",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 135,
+      "image_sha256": "6d2b22e478f0c17bf5d4cc02d9173a7e92df63896bf590d9e73ac75e79b8c311",
+      "reasons": [
+        "While the image shows hooked claws, it's difficult to determine if it's a single creature or just parts of one. More of the body needs to be visible to establish it as a complete organism.",
+        "The creature is somewhat abstract and doesn't clearly read as a believable invented species. It's too fragmented."
+      ],
+      "fix": "Revise the prompt to request a more complete depiction of the creature, specifying body segments (e.g., head, torso, limbs) and a more defined overall form. Add 'detailed anatomy' to the prompt to encourage a more believable biological structure."
+    },
+    {
+      "id": "trunk-and-bark-10",
+      "name": "plate-hopper",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 144,
+      "image_sha256": "ad836ae2d15c90b21c3a13f5bbe8fbb76296e44de6bf016b585e6dcee9e2433e",
+      "reasons": [
+        "The legs do not read as 'spring legs'. They appear as standard lizard legs.",
+        "The creature, while not a *direct* copy of a real animal, is very lizard-like and doesn't feel sufficiently invented. It lacks unique features to make it truly believable as a new species."
+      ],
+      "fix": "Revise the prompt to specifically request exaggerated or unusual leg structures that clearly convey a 'spring' mechanism (e.g., coiled muscles, segmented legs, visible springs). Also, add more detail to the prompt requesting unique features beyond a lizard-like base - perhaps unusual skin textures, extra limbs, or a different head structure."
+    },
+    {
+      "id": "trunk-and-bark-13",
+      "name": "fork-spanner",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 119,
+      "image_sha256": "29b4ed84a4215cc82913fa1bb9c80bdcd7b007072462a56a376197a31492ff83",
+      "reasons": [
+        "The illustration depicts a wrench, not a creature.",
+        "There are no anchor spurs visible.",
+        "The image does not show a living organism."
+      ],
+      "fix": "The prompt needs to be re-executed with a focus on generating a biological creature. Add details to the prompt like 'organic form', 'animalistic features', 'scales, fur, or feathers', and 'anatomical structure' to guide the image generation towards a believable creature. Specifically request 'anchor spurs' as a distinct feature of the creature's anatomy."
+    },
+    {
+      "id": "trunk-and-bark-12",
+      "name": "echo-listener",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 156,
+      "image_sha256": "6b290013d6d19a0ed06e2c541b14043cc9cd3e3d6c22b440f3b7ad088cca384c",
+      "reasons": [
+        "The creature, while invented, is *very* recognisably based on a rat, making it less convincingly alien. It's too close to a real species.",
+        "There is a machine with clearly readable words on it.",
+        "While 'dish ears' are present, they are very small and blend into the head, making them less prominent."
+      ],
+      "fix": "Revise the prompt to request a creature that is less obviously based on existing animals (e.g., 'a creature with insectoid and mammalian features'). Add 'no text' to the 'must not show' list. Emphasize the size and shape of the 'dish ears' - 'large, prominent dish-shaped ears'."
+    },
+    {
+      "id": "trunk-and-bark-14",
+      "name": "crevice-cleaner",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-14/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "5682cda99885e885fb7a4fb0be67dab5662a672bf3157b19d84276a8291d2f5a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-15",
+      "name": "dome-parasite",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "d4959575815ea58bfec1580a1f423e9b1d02b9d9afb394e16e5b7871fff26602",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "trunk-and-bark-17",
+      "name": "cavity-hider",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "86f1778accd6f7f35f9e1f8f2f217a6ccafb0fed9f831dc3ddaceceef004cfd0",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "trunk-and-bark-18",
+      "name": "bloom-pollinator",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 65,
+      "image_sha256": "d217b8dec38707a8b7109cfa6ce40f68d696fa6a02bd4e159dbf2a30ec760b3f",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief. It depicts a single, invented creature with most of its body visible and a clearly visible coiled tongue. It does not contain people, human faces, a second creature, or readable text/logos."
+    },
+    {
+      "id": "trunk-and-bark-19",
+      "name": "dew-drinker",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "cc28cc4b768fa143dc2ca030f0374e53e79d7cddb839c81587167d0f61f9322e",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "trunk-and-bark-16",
+      "name": "swarm-grazer",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 148,
+      "image_sha256": "5d2d176000104893ef26a37e0832be9d4f827644b0c45d73380c09b16f84ef75",
+      "reasons": [
+        "The text on the page is clearly readable, violating the 'Must not show' condition.",
+        "The glow dots are very subtle and could be mistaken for reflections or imperfections in the creature's shell. They need to be more prominent to be clearly identifiable as 'glow dots'."
+      ],
+      "fix": "Revise the prompt to explicitly state that the text should be illegible or abstract, and to emphasize the need for clearly visible, distinct glow dots on the creature. For example: 'Must not show: people or human faces, a second creature, or any clearly readable text. Glow dots should be a prominent feature, clearly visible and distinct from reflections or surface textures.'"
+    },
+    {
+      "id": "trunk-and-bark-20",
+      "name": "trunk-scaler",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 137,
+      "image_sha256": "08104e5296eeb14d8b1a06c6a1941a0ec261d7b51c287801068fdbf001a74019",
+      "reasons": [
+        "The creature is too similar to a spider, making it a recognisable real species. While 'invented' doesn't mean *completely* alien, it needs to be more distinct.",
+        "The 'suction soles' are not clearly visible or distinguishable as such. They appear as simple claws."
+      ],
+      "fix": "Revise the prompt to request a creature with insectile or crustacean features, but with a body plan significantly different from a spider. Specifically request larger, more defined pads or structures on the feet that clearly read as suction cups or adhesive pads, and emphasize a non-arachnid body structure."
+    },
+    {
+      "id": "trunk-and-bark-21",
+      "name": "lichen-mimic",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "a83d06294e37731340c0aa852138fed84ce82f7017634a4ae10fd7c655c0f0eb",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-22",
+      "name": "grub-prober",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 125,
+      "image_sha256": "480d6b4ee8970dcc7e04b422019e621b6ca431db1068f52dea63c7997cce4f63",
+      "reasons": [
+        "The text on the right side of the image is clearly readable, violating the 'Must not show' condition.",
+        "While the creature is invented, the text 'BELEMNAI' and other labels are clearly readable, which is not allowed."
+      ],
+      "fix": "Revise the prompt to explicitly state that all text should be illegible or absent. For example: 'Must not show: people or human faces, a second creature, or *any* readable words or logos. Any text present should be stylized as scribbles or uninterpretable markings.'"
+    },
+    {
+      "id": "trunk-and-bark-25",
+      "name": "fungus-farmer",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-25/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "bb4bc7f8279da000efe7b32be042b45f3e1ceb28fd3a43bdc3ddf2d90c6f3efa",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "trunk-and-bark-23",
+      "name": "dusk-watcher",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 93,
+      "image_sha256": "8117fa81a95f64aa3344bce76ba86698dd71f1ec439716ed0e924f9426b86268",
+      "reasons": [
+        "There is a second creature visible, partially hidden in the tree trunk. It has eyes and a vaguely discernible face.",
+        "There are clearly readable initials/a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'only one creature' and 'no signatures or markings'. Consider adding 'in a natural environment' to encourage a more complete view of the creature."
+    },
+    {
+      "id": "trunk-and-bark-24",
+      "name": "trunk-diver",
+      "job_id": "aijob-e00kcpkjpgzwtgn193",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-02/cards/trunk-and-bark-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 120,
+      "image_sha256": "413a4c11c43c58d2f5375045999f5619f987b340cf7dd64f15c8ebc85ea1c5bf",
+      "reasons": [
+        "The illustration depicts a person paragliding, not an invented creature.",
+        "The image clearly shows a human figure with recognisable equipment (parachute, backpack, fins).",
+        "The 'parachute membrane' is a standard paraglider, not an organic structure."
+      ],
+      "fix": "Revise the prompt to explicitly request a non-human creature with a biological or naturally-formed membrane used for gliding or parachuting. Emphasize the need for a fantastical, invented species, and avoid any elements that suggest a human or human technology."
+    },
+    {
+      "id": "understory-04",
+      "name": "bloom-mimic",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "34d448e854f29697392a5bda7d2e3c9f1a9e6f5b4e0bb5cb8df145bfc84de8fb",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "understory-05",
+      "name": "petal-grazer",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "9e6aecfb6c434cbfa39ffb30a370a400c9d0287554b529a083c14e4dff0fc3bf",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "understory-03",
+      "name": "pollen-carrier",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 132,
+      "image_sha256": "0d01fd3d2e3107e95d323dbb4a5a5c0948549e6b4d04cf62045d8affcc65b45c",
+      "reasons": [
+        "The creature is *too* similar to a bee. While it doesn't need to be completely alien, it reads very strongly as a modified bee rather than a truly invented creature.",
+        "The 'pollen baskets' are not clearly visible - they are present, but blend into the body and are not distinct enough to read as such."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual features for the creature, moving further away from bee/insect archetypes. Specifically request more prominent and clearly defined pollen baskets, perhaps with a different colour or texture to make them stand out."
+    },
+    {
+      "id": "understory-01",
+      "name": "bloom-borer",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-01/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 122,
+      "image_sha256": "456f7dc03c1a569c1df1027d58c08608a8a434a99b2931e71accc07c89bd049e",
+      "reasons": [
+        "The 'drill snout' is not clearly visible. It's difficult to discern any feature that reads as a drill. The creature's head is small and indistinct.",
+        "While the creature is invented, it strongly resembles a beetle, making it less convincingly alien."
+      ],
+      "fix": "Revise the prompt to emphasize a more prominent and distinct 'drill snout' feature. Specifically request a head structure that clearly suggests a drilling or boring action. Also, add 'avoid insect-like features' to the prompt to encourage a more unique design."
+    },
+    {
+      "id": "understory-07",
+      "name": "frond-hanger",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-07/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "7d6fd9fb5f0c4213992d4829d08da9909024b7c5b7f0e663529c00ce6aff453e",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "understory-06",
+      "name": "frond-glider",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-06/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "cb1542e35580ccc47ddb2797797669008768d96ad71939f8eb1d83a1937bbf90",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "understory-02",
+      "name": "nectar-prober",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-02/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 182,
+      "image_sha256": "b598cb3de782d2e98eccce117050e2c193a574d71513d81d6db19c7b3d40beee",
+      "reasons": [
+        "The 'thread tongue' is not clearly visible. It's difficult to discern what constitutes the tongue in the image.",
+        "While the creature is invented, it heavily resembles an insect, specifically a fly or moth. It lacks enough unique features to feel truly alien or convincingly 'new'."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual anatomical features beyond insect-like structures. Specifically request a clearly visible, thread-like appendage extending from the head or mouth area to represent the 'thread tongue'. Also, add descriptors to move away from insect-like features, such as 'crystalline exoskeleton', 'bioluminescent markings', or 'multiple limbs'. For example: 'Field-guide plate of an invented creature with a crystalline exoskeleton, most of its body visible, with a clearly visible thread-like tongue extending from its head.'"
+    },
+    {
+      "id": "understory-10",
+      "name": "shade-stalker",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-10/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "1b2e7dc0757926ce213beab4912357ffdb46842d1ae3c2864fbb1aba1706aa93",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "understory-11",
+      "name": "gap-weaver",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 27,
+      "image_sha256": "f994547de420757f12f5bc702ca96bd5744622095770ef14a5a1a23f14464efc",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "understory-08",
+      "name": "frond-cleaner",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 121,
+      "image_sha256": "cdf2423dd2485eab9c552f937d83461985c693e016d2fe2ce60e3169d400b136",
+      "reasons": [
+        "The image shows a fern, which is a recognisable real species, not an invented creature.",
+        "There is no creature visible at all, let alone most of its body.",
+        "There are no 'tweezer fingers' present in the image."
+      ],
+      "fix": "Revise the prompt to explicitly request a creature with specific characteristics (e.g., 'a six-legged insect-like creature with long, thin, pincer-like appendages'). Emphasize that the creature should be clearly visible and not resemble any known animal."
+    },
+    {
+      "id": "understory-09",
+      "name": "pinna-cutter",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 119,
+      "image_sha256": "b9466c97a25befd83872a9326d3af865cf7b64c6cd029758e4e02c2d449b52df",
+      "reasons": [
+        "The illustration shows a plant (fern), not a creature.",
+        "There are no serrated jaws visible.",
+        "Most of the body of a creature is not visible, as there *is* no creature."
+      ],
+      "fix": "Rewrite the prompt to explicitly request an animal or fantastical creature, and emphasize the need for visible anatomical features like jaws. For example: 'Illustration of a newly discovered animal species, resembling a reptile with prominent serrated jaws. Show most of the creature's body, in a field-guide style.'"
+    },
+    {
+      "id": "understory-12",
+      "name": "seed-cracker",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 129,
+      "image_sha256": "447d0fe89efca35c189d7377522a4a1aba9c2220f0b18f071f99265a8a524f95",
+      "reasons": [
+        "The creature, while invented, doesn't clearly display 'crusher jaws'. Its mouth is small and doesn't suggest powerful crushing ability.",
+        "The creature resembles a capybara too closely, reducing believability as a truly invented species."
+      ],
+      "fix": "Revise the prompt to specifically request exaggerated or prominent jaws, and to emphasize features that differentiate the creature from existing animals. For example: '...with large, powerful jaws designed for crushing shells or bones.' and '...a creature with features unlike any known animal, perhaps with unusual limbs or body proportions.'"
+    },
+    {
+      "id": "understory-14",
+      "name": "pool-sifter",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-14/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "bf49239a6d45d3182ebea40b71241ef610a0ed41570435102484c91fa4d8d61b",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "understory-16",
+      "name": "bark-gleaner",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "090a8349a0253c3388e111fc6bc1db2ce9a391b26c956c31f65c0e4ad6707093",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "understory-15",
+      "name": "root-tunneller",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-15/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 116,
+      "image_sha256": "1f64b9aab93194e094cf1794c552e7ef70dcb0ca98c9aa1ccbc766584e021e06",
+      "reasons": [
+        "The snout tip does not read as glowing; it's a dark color and blends with the rest of the head.",
+        "The style is very illustrative and 'designed' - it doesn't feel like a naturalistic depiction of a creature, making believability harder to achieve."
+      ],
+      "fix": "Revise the prompt to specifically request a brighter, more luminous color for the snout tip, and add 'naturalistic illustration' or 'zoological illustration' to the prompt to encourage a more believable style."
+    },
+    {
+      "id": "understory-18",
+      "name": "swarm-forager",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "97525882c399a734795b4cb8f8601205f812b1d2e1acad4cf3f7c49b8e7fa9df",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "understory-13",
+      "name": "pool-paddler",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 220,
+      "image_sha256": "8c68eb279b1d6c38c7398d4c8d2bf093227a6a7c0c709f33735fb21499c0c9be",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real animal, strongly resembles a beluga whale or similar cetacean. It lacks sufficient unique features to be considered convincingly invented.",
+        "The 'side swim fins' are very small and subtle, and could easily be missed. They don't read strongly as fins.",
+        "The style is very illustrative and 'clean' - it doesn't feel like a field guide illustration, which would typically be more detailed and less stylised."
+      ],
+      "fix": "Revise the prompt to specifically request a creature that is *not* cetacean-like, and to emphasize unique, alien features. Add 'detailed illustration' and 'field guide style' to the prompt.  Specifically request larger, more prominent side fins. For example: 'Detailed field-guide illustration of a completely invented aquatic creature, not resembling any known animal (especially not whales or dolphins). The creature should have large, clearly visible side fins. Field guide style, detailed linework, watercolor effect.'"
+    },
+    {
+      "id": "understory-17",
+      "name": "stalk-climber",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-17/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 132,
+      "image_sha256": "dc9d1f21cd137c42f4dc216028eb2f0995772265592833293c38f0df1e51036d",
+      "reasons": [
+        "The creature strongly resembles a snake, a recognisable real species.",
+        "While most of the body is visible, there are no visible toe pads or feet.",
+        "The creature is coiled around a plant stem, not displaying its full body in a way that suggests a field-guide illustration."
+      ],
+      "fix": "Rewrite the prompt to specify a creature *not* resembling a snake or other known animal. Add details to the prompt to ensure the creature has visible limbs with sucker pads. Request a pose more suitable for a field guide illustration, such as standing or walking, to show more of its body."
+    },
+    {
+      "id": "understory-19",
+      "name": "turret-builder",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 532,
+      "tokens_out": 27,
+      "image_sha256": "2a63d83f53eafdc51ae94cb473e380d99206ce81c6e0366f391e7df634b23f9c",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "understory-21",
+      "name": "dew-collector",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "b300ecf69fd414b3cdb3bc2d86c3581f431eb27f38ce8ffe5ebcca78737e9221",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "understory-23",
+      "name": "hitch-rider",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-23/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "20f0b78a6239b26debb68f9d031ffa62816a1b8351163560b0b5c6f03c8f0b62",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "understory-20",
+      "name": "chorus-caller",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 149,
+      "image_sha256": "fb70ea09d3f3e77e3fdd2dfc257a4ae7ba89e0ee367810996c65f0a98bf76d7a",
+      "reasons": [
+        "The 'pouched throat' is not clearly visible. It's present as a slight swelling, but isn't prominent or easily read as a pouch.",
+        "The creature is *almost* believable, but leans too heavily towards a known animal (a mongoose or similar). It needs more unique features to feel truly invented."
+      ],
+      "fix": "Refine the prompt to emphasize a more distinct pouch-like structure on the throat. Add details to the creature's anatomy that differentiate it more strongly from existing animals - perhaps unusual limbs, scales, or head ornamentation. For example: 'invented creature with a large, inflatable throat pouch, six legs, and iridescent scales'"
+    },
+    {
+      "id": "understory-25",
+      "name": "mote-skimmer",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-25/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "b3af0620d4c3fb04c9de8380cb7a25bd3a92b4116d2ef9a238d9032bef54f96b",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "understory-22",
+      "name": "gap-watcher",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 200,
+      "image_sha256": "25c8c185fba2eb1de85b5aa69cdd71670dc59b718de8ac0043ab40819464af1d",
+      "reasons": [
+        "The creature is too similar to a real animal (a hairless dog). It doesn't feel convincingly 'invented'.",
+        "While the eyes are large, they don't read as particularly *oversized* for the head - they're proportionally normal."
+      ],
+      "fix": "Rewrite the prompt to emphasize a more alien or unusual body plan. For example: 'Field-guide plate of an invented creature, for world-building: judge whether it works as a believable illustration of a new species, not whether it matches a description exactly. The creature should have a body plan unlike any known Earth animal, with features like multiple limbs, unusual skin texture, or an asymmetrical form. Must show: one invented creature (not a recognisable real species), most of its body visible, with something that reads as dramatically oversized eyes. Must not show: people or human faces, a second creature, or clearly readable words or logos.'"
+    },
+    {
+      "id": "understory-24",
+      "name": "echo-flitter",
+      "job_id": "aijob-e00s1vf5xgv1kt48rk",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-03/cards/understory-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 142,
+      "image_sha256": "40058f6fbb6148b6ca1cc22be04079837fb315db0beb78c4a4e78f72f1c7d6d5",
+      "reasons": [
+        "The 'cupped ear fans' are not clearly visible. They are represented by the wings, but wings are not ears. The prompt specifically asks for ear fans.",
+        "While the creature is invented, it strongly resembles a bird, making it less convincingly 'new'."
+      ],
+      "fix": "Revise the prompt to explicitly request features *in addition* to wings that function as ear fans. For example: '...with something that reads as cupped ear fans, *in addition to wings*.' Also, add a constraint to make the creature less bird-like, such as '...with insect-like legs and a segmented body.'"
+    },
+    {
+      "id": "stream-02",
+      "name": "pool-skimmer",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 532,
+      "tokens_out": 21,
+      "image_sha256": "89f897454e2a1f524acb953152c2ceb8e705cfd1e326e7c58adc9e4e9162ded9",
+      "reasons": [],
+      "fix": "No fix needed."
+    },
+    {
+      "id": "stream-01",
+      "name": "riffle-grazer",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "41f5e763d5df196e56818ae0cae8feb3d4b78192cb8b21f4830fcaedfc55ef53",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-03",
+      "name": "lure-ambusher",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "6bab6be9ed694f85fb0a2b0eb563f16970a84101f2f4ae824629e3df2ba00c0f",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "stream-05",
+      "name": "case-bearer",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "167a74317468ffbebb3e0e4c168545a47c79c5336e657ddf1d8ddb43a9b4de60",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-08",
+      "name": "shell-cracker",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "282ab8f6c1c75c4e320c3249752c11e80712eeb9012786cb257b6a031ac6c17f",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-04",
+      "name": "gravel-sifter",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 168,
+      "image_sha256": "72c96dcc6f14d9a58bd9681a7263b21c420138cd46a346b686de5c11db2fa61c",
+      "reasons": [
+        "The 'fringed sieve snout' is not clearly visible. While there's a mouth-like structure, it doesn't read as fringed or sieve-like. It's more of a simple opening.",
+        "The creature, while not a *direct* copy of a real species, is very reminiscent of a millipede or similar segmented invertebrate. It lacks enough unique features to feel truly invented."
+      ],
+      "fix": "Revise the prompt to emphasize the 'fringed sieve snout' - specifically request visible fringe-like structures around the mouth and a texture suggesting a filtering mechanism. Also, add more unique anatomical features to the creature to differentiate it further from known invertebrates. For example, request bioluminescent markings, unusual limb structures, or a distinct head shape."
+    },
+    {
+      "id": "stream-07",
+      "name": "root-cutter",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 106,
+      "image_sha256": "d7e99cd62d6b0af8c1efaf5ccaa49bcd7a194b8ba857c99b4b18a88ba363f858",
+      "reasons": [
+        "The creature is *very* similar to a wolf, making it not convincingly 'invented'.",
+        "There is a small tag visible at the bottom of the image which appears to have readable text on it."
+      ],
+      "fix": "Revise the prompt to request a creature with more unusual features, further from known animal forms. Specifically ask for features that differentiate it from canids. Add 'no tags or labels' to the 'Must not show' list."
+    },
+    {
+      "id": "stream-06",
+      "name": "bell-drifter",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 161,
+      "image_sha256": "8703b506a324590fd72f9118270dcdca2d97a8004047768cea3258f0703e8c20",
+      "reasons": [
+        "The 'trailing arm crown' is not clearly visible or interpretable as such. It's present as tendrils, but doesn't read as a crown or arms trailing from it.",
+        "While the creature is invented, the composition and style are very abstract and don't clearly show 'most of its body'. It's difficult to understand the full form of the creature."
+      ],
+      "fix": "Revise the prompt to be more specific about the 'trailing arm crown'. For example, 'a structure resembling a crown formed by trailing, arm-like appendages'. Also, add 'a clear sense of body structure' or 'a more defined body shape' to the 'Must show' section to encourage a less abstract representation."
+    },
+    {
+      "id": "stream-12",
+      "name": "strandline-scavenger",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 103,
+      "image_sha256": "a8fee28ebf753aa3cf22462cf1087615d0a7eb8d83f0fc978671ed7b9c94b29b",
+      "reasons": [
+        "There are clearly readable words/a logo in the top right corner of the image.",
+        "While the creature is invented, it strongly resembles a crab or spider, potentially lacking enough originality to be considered a truly new species."
+      ],
+      "fix": "Revise the prompt to explicitly exclude crab or spider-like features and remove the text/logo from the image.  Specifically, add 'avoid crustacean or arachnid characteristics' to the prompt."
+    },
+    {
+      "id": "stream-11",
+      "name": "silt-burrower",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 112,
+      "image_sha256": "1ae974ce6d7199aba361c26310fc86c0a31e3f60c193dab817542f8bab900d3a",
+      "reasons": [
+        "The illustration depicts a construction excavator, a recognisable real machine, not an invented creature.",
+        "There is no spiral snout visible.",
+        "The image does not resemble a field-guide plate."
+      ],
+      "fix": "Rewrite the prompt to specifically request a biological creature with fantastical features. For example: 'Illustration of a large, quadrupedal creature with thick scales and a long, spiraling snout, in the style of a vintage field guide illustration. Focus on anatomical detail and a naturalistic pose.'"
+    },
+    {
+      "id": "stream-09",
+      "name": "glow-swarm",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 182,
+      "image_sha256": "c027b0bfe5a18a8b3da26d5e6b5399d0e6dda4c395b82f8e7ef7888993148438",
+      "reasons": [
+        "The 'glowing tail band' is represented as a string of dots, which doesn't read clearly as a band around the tail. It's too abstract and could be misinterpreted as debris or a trail.",
+        "The creature, while not a *direct* copy of a real species, is very insect-like and lacks enough unique features to feel truly invented. It's too close to a dragonfly or similar flying insect."
+      ],
+      "fix": "Revise the prompt to specify a more distinct 'glowing tail band' - for example, 'a thick band around the base of the tail that emits a soft blue glow'. Also, add details to the creature to make it less insect-like and more unique, such as unusual limb structures, skin textures, or head shapes. Consider adding features that suggest a different evolutionary path."
+    },
+    {
+      "id": "stream-10",
+      "name": "ripple-glider",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 170,
+      "image_sha256": "f286fa880508aedfdf8fbaff4068725f0100b34d92768238750161f0c2b9b605",
+      "reasons": [
+        "The creature strongly resembles an aircraft (specifically a glider or experimental plane) rather than a biological organism.",
+        "While 'belly skid fins' are present, the overall form is too mechanical and lacks the organic qualities expected of a creature.",
+        "Most of the body is visible, but it doesn't read as a creature's body - it reads as a vehicle's fuselage."
+      ],
+      "fix": "Revise the prompt to emphasize organic forms and biological plausibility. Add keywords like 'bioluminescent', 'scaled', 'segmented', 'membrane', 'tendrils', 'exoskeleton' or 'cartilage' to steer the image generation away from mechanical designs. Specifically request features that would differentiate it from an aircraft, such as visible organs or a more asymmetrical body plan."
+    },
+    {
+      "id": "stream-15",
+      "name": "weed-browser",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "7f1e71ebb258559bc3fb5497afe3066eacd2c613f9ab7ca53b3c8976acdc2ec8",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "stream-16",
+      "name": "boulder-hopper",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "12caf1a9eaa4619278965985ceea4c4fb17ba2b09c1525a41d815a1d94f613a5",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "stream-17",
+      "name": "current-anchor",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "8f7377f98d8e890f335f74e3f240cad658b3e9d66f6d05fba8d2d03af68cdb2a",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "stream-18",
+      "name": "air-bell-diver",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "8cce9458eb97a64fe4891b17177fd3d7d0cad50d296d0cf74e845fc92c439b16",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-13",
+      "name": "gill-clamper",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 162,
+      "image_sha256": "7c1a6a33400f6377eedc17c13279d5cfdc76fedf7e18a8cf7969f4261bdc1c01",
+      "reasons": [
+        "The 'sucker collar' is not clearly visible or identifiable. It's unclear what part of the creature is meant to be the collar, and it doesn't read as a 'sucker' in any way.",
+        "The creature, while not a *direct* copy of a real species, is very reminiscent of a woodlouse or pillbug, making it less convincingly 'invented'."
+      ],
+      "fix": "Revise the prompt to specifically request a more distinct 'sucker collar' - perhaps a ring of clearly defined suckers around the body. Also, add details to the creature's anatomy to make it less similar to known terrestrial invertebrates. Consider adding features like unusual limbs, sensory organs, or body coverings."
+    },
+    {
+      "id": "stream-14",
+      "name": "algae-tender",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 154,
+      "image_sha256": "5920f8a053fd24427dcebe3a546f45862699815d0cd636b3d2004f6ff3f88821",
+      "reasons": [
+        "The image shows a person, which is explicitly forbidden in 'Must not show'.",
+        "The image does not show an invented creature; it shows a human.",
+        "There is no spine crest visible.",
+        "The image does not depict a field-guide plate as requested."
+      ],
+      "fix": "Rewrite the prompt to explicitly request an animal or creature that is not human, and emphasize the need for a spine crest. Add 'animal' or 'creature' to the prompt. For example: 'Field-guide plate of an invented animal, for world-building... Must show: one invented animal (not a recognisable real species), most of its body visible, with something that reads as spine crest.'"
+    },
+    {
+      "id": "stream-19",
+      "name": "glow-trapper",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "7cec7e05ba47158c83bef2911799536065d3c31fc94b96506d776e9a757a2cb1",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-20",
+      "name": "rock-mimic",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 107,
+      "image_sha256": "dcc499795b78e0d7a718ae776314f4162f6ebd4dfea30be5ab589791cf6e5362",
+      "reasons": [
+        "The 'ridged back plates' are not clearly visible - the texture is more bumpy than ridged. It's hard to discern distinct plates.",
+        "There are some illegible markings in the bottom left corner that could be interpreted as words/logos."
+      ],
+      "fix": "Refine the prompt to specifically request 'clearly defined, overlapping ridged plates' on the creature's back. Add 'no text or markings' to the 'Must not show' list."
+    },
+    {
+      "id": "stream-21",
+      "name": "nest-fanner",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 126,
+      "image_sha256": "232dc98fd884e557f74bbc19891d04ce3f865423b688d651b4b413e8346195d7",
+      "reasons": [
+        "The creature is *too* similar to a heron, a recognisable real species. It lacks enough unique features to be considered convincingly invented.",
+        "While a tail fan is present, it's subtle and doesn't read strongly as a defining feature."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual features. Add constraints like 'asymmetrical features', 'bioluminescent markings', or 'multiple limbs' to push the design away from existing animal forms. Also, ask for a more prominent and distinct tail fan, perhaps specifying its shape or texture."
+    },
+    {
+      "id": "stream-22",
+      "name": "current-rider",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 140,
+      "image_sha256": "b180fbc3002bb3dfd7c0026d467a35a4c6b3c368b261a9bf1e339a305620c087",
+      "reasons": [
+        "The illustration depicts a boat, which is a recognisable real species and not an invented creature.",
+        "There is no dorsal sail visible; the image shows a sail on a boat.",
+        "Most of the boat is visible, but it is not a creature."
+      ],
+      "fix": "Revise the prompt to explicitly request a biological creature, not a vehicle. Add details to suggest a fantastical or alien biology, and specifically request a prominent dorsal sail. For example: 'Illustration of a large, quadrupedal reptilian creature with a prominent dorsal sail running along its back. The creature should have unusual skin textures and features suggesting an alien biology.'"
+    },
+    {
+      "id": "stream-23",
+      "name": "fall-climber",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 159,
+      "image_sha256": "d692dc9ef435e7f7a22296757648c6aaee19511fcfc84ff62e73acf9e1a2d700",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very humanoid and doesn't feel convincingly alien. It resembles a very thin human. The 'suckered toe pads' are present, but are very small and not a prominent feature.",
+        "There are clearly readable words/a logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to emphasize a more alien morphology. Specifically request features that deviate significantly from human anatomy (e.g., number of limbs, skin texture, head shape). Add 'no text or logos' to the 'must not show' list.  Consider adding details about the environment to further emphasize the creature's adaptation to it."
+    },
+    {
+      "id": "stream-25",
+      "name": "pool-stalker",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-25/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "7b28d090b9323b49b4bd0c5d9aa42a81fd2b14da8d5913ff462e8a31400c66bf",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "stream-24",
+      "name": "bloom-pollinator",
+      "job_id": "aijob-e00b7r7w24ppxn5j1g",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-04/cards/stream-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 193,
+      "image_sha256": "e351ce487c98436e27e1c818cb929e03f394f65b50da9d4639a349a66fe6e390",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very insect-like and lacks a sense of truly being 'invented'. It feels like a modified bee/fly rather than something wholly new.",
+        "There is no visible coiled tongue."
+      ],
+      "fix": "Rewrite the prompt to emphasize more unusual features and a less insect-like base. Add 'clearly visible coiled tongue' to the 'Must show' section. For example: 'Field-guide plate of an invented creature, for world-building: judge whether it works as a believable illustration of a new species, not whether it matches a description exactly. Must show: one invented creature (not a recognisable real species, avoid insect-like forms), most of its body visible, with a clearly visible coiled tongue. Must not show: people or human faces, a second creature, or clearly readable words or logos.'"
+    },
+    {
+      "id": "riverbank-03",
+      "name": "stem-climber",
+      "job_id": "aijob-e00qw9kr0e6pe8sz8c",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "2587e8e549afbd1e27196b21cc5a67b843ea8a9f6a0a974478e99dfc1ea482e3",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "riverbank-04",
+      "name": "reed-borer",
+      "job_id": "aijob-e00qw9kr0e6pe8sz8c",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 101,
+      "image_sha256": "a836285a7981e7bf8efe5bae789eef6f7e78ab709858df2353876ed0b387d435",
+      "reasons": [
+        "The 'spiral drill snout' is not clearly visible; it appears as a simple beak.",
+        "The creature, while invented, has strong avian characteristics which make it less convincingly alien."
+      ],
+      "fix": "Refine the prompt to emphasize a more pronounced, spiraling or drilling structure for the snout. Add details to the creature's anatomy to move it further away from bird-like features, perhaps incorporating insectoid or reptilian elements."
+    },
+    {
+      "id": "riverbank-01",
+      "name": "mud-prober",
+      "job_id": "aijob-e00qw9kr0e6pe8sz8c",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-01/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 107,
+      "image_sha256": "1e9d672e3a5ab51f74a3e29b82aad7168bba0ec06910bb0ce23adf10f13c290c",
+      "reasons": [
+        "The text in the box is clearly readable, violating the 'Must not show' condition.",
+        "While the creature is invented, the text box gives it a feeling of being a labelled specimen, rather than a field guide illustration."
+      ],
+      "fix": "Revise the prompt to specifically request that any text present should be illegible or appear as scientific notation/symbols rather than readable words. Also, suggest a more naturalistic background to reinforce the 'field guide' aspect."
+    },
+    {
+      "id": "riverbank-02",
+      "name": "silt-eater",
+      "job_id": "aijob-e00qw9kr0e6pe8sz8c",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-02/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 182,
+      "image_sha256": "32853191dc97e47bb8514e3708338af76dc38da58cba9f60dbc1d16f8d68c614",
+      "reasons": [
+        "The creature, while invented, is very simple and lacks detail to be believable. It resembles an inanimate object more than a living being.",
+        "The 'funnel mouth' is not clearly defined or integrated into the creature's anatomy; it appears as a simple protrusion on top.",
+        "The creature lacks any features suggesting movement, feeding, or interaction with its environment, making it less convincing as a species."
+      ],
+      "fix": "Revise the prompt to request more anatomical detail, suggesting features like limbs, sensory organs, or a more complex mouth structure. Specify a habitat or behavior to inspire more organic design choices. For example: 'Field-guide plate of a slow-moving, fungal creature that filters nutrients from swamp water. Must show a creature with a large, funnel-shaped mouth for filtering, and root-like appendages for stability.'"
+    },
+    {
+      "id": "riverbank-05",
+      "name": "reed-harvester",
+      "job_id": "aijob-e00qw9kr0e6pe8sz8c",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05/cards/riverbank-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "e0514fd6136012b2bf352409054fdc817d32452701faf5709cd689263711fbcf",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "riverbank-08",
+      "name": "swarm-flyer",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "3d3bf06ca46084355cd5dcd0a9c1a58cdcdf4e948cf9e8b2ebf04a77751dfee9",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "riverbank-06",
+      "name": "stone-grazer",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 168,
+      "image_sha256": "7d1f1417f7d6452b5c99ddaccdc2d81f7f9f132fd1ef402b9c013aca08d6e191",
+      "reasons": [
+        "The 'rasping tongue' is not clearly visible. While the mouth is present, it doesn't read as a rasping tongue - it's ambiguous.",
+        "The creature, while not a *recognisable* real species, is very similar to a tardigrade/water bear, which is a real species. It needs to be more distinct."
+      ],
+      "fix": "Revise the prompt to specifically request a more visible, textured, or otherwise distinct 'rasping tongue' and to emphasize the need for a creature that is *very* different from any known Earth animal. Perhaps add descriptors like 'with crystalline structures' or 'covered in spines' to the tongue, and 'with bioluminescent markings' or 'possessing multiple limbs' to the creature itself."
+    },
+    {
+      "id": "riverbank-07",
+      "name": "plume-pollinator",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 169,
+      "image_sha256": "271733b65084ae88f8c63455943c2bfe463624d294d2fc3578130b8358ca3722",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very butterfly-like and lacks sufficient unique features to feel truly invented. It's too close to a known form.",
+        "The antennae are simple and thread-like, not 'plume' antennae as requested. Plume antennae have a feathery or branched structure."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual body structures for the creature, beyond just wings and a typical insect body plan. Specifically request 'large, feathery or branched plume antennae' and ask for features that differentiate it significantly from butterflies or moths (e.g., unusual leg structure, body covering, or number of wings). Consider adding a detail about the environment it lives in to inspire more unique adaptations."
+    },
+    {
+      "id": "riverbank-09",
+      "name": "bank-digger",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 187,
+      "image_sha256": "e6d964fcdaaa1ab6d0e51cb848eb7a46dd97612e788cbe435689324dc39c2fe1",
+      "reasons": [
+        "The 'scoop claws' are not clearly visible. While the feet are present, they don't distinctly read as scoops, and are quite small.",
+        "The creature, while not a *direct* copy of a real animal, is very reminiscent of a badger or wolverine, making it less convincingly 'invented'."
+      ],
+      "fix": "Revise the prompt to specifically request larger, more pronounced scoop-shaped claws on the creature's feet. Also, add details to the creature's anatomy to make it less similar to existing mustelids (e.g., different head shape, more unusual fur pattern, additional limbs or sensory organs). For example: '...with large, shovel-like claws on its forefeet. The creature should have a distinctly non-mammalian skeletal structure, perhaps with visible external bone plates or a segmented body.'"
+    },
+    {
+      "id": "riverbank-10",
+      "name": "root-filterer",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 103,
+      "image_sha256": "e5dff65fd01998f4e7d13c849773a3cf58d687a5b9e06b2e29abe58170017d83",
+      "reasons": [
+        "The 'fan arms' are not clearly visible or interpretable as such. They appear as a mass of root-like structures, not distinct appendages.",
+        "There are clearly readable words at the bottom of the image."
+      ],
+      "fix": "Revise the prompt to specifically request distinct, fan-like appendages extending from the body of the creature, and to explicitly state 'no text' or 'no writing' to avoid the inclusion of readable words."
+    },
+    {
+      "id": "riverbank-11",
+      "name": "shell-crusher",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 167,
+      "image_sha256": "3f30f9140cf29d43a988fba5df018ddc0106549fced209a6e554f8b271ce9dd2",
+      "reasons": [
+        "The creature is too similar to a real-world bird (specifically a shorebird like a curlew or godwit). It doesn't feel sufficiently 'invented'.",
+        "While it has a beak, it doesn't read as 'crushing jaws' - it's a long, slender beak more suited to probing for food.",
+        "The style is good for a field guide, but the creature itself lacks originality."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual features. Specifically, ask for features that suggest powerful jaws (e.g., a wider, more robust head, visible teeth or strong jaw muscles). Also, request features that clearly differentiate it from existing bird species - perhaps unusual limbs, scales, or a different body plan."
+    },
+    {
+      "id": "riverbank-12",
+      "name": "silk-netter",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 158,
+      "image_sha256": "9964d035f98c298c7793140581cf197562aefa909fb8b6efffda666dc9ab9636",
+      "reasons": [
+        "The 'silk spurs' are not clearly visible or identifiable as such. They appear as radiating lines from the head, which doesn't read as spurs on the body.",
+        "The creature's head and face are somewhat humanoid, bordering on a human face, which is disallowed."
+      ],
+      "fix": "Revise the prompt to emphasize the spurs being located on the legs or body, and to explicitly state 'no humanoid features' or 'no faces'. For example: 'Must show: one invented creature, most of its body visible, with silk spurs extending from its legs. Must not show: people, human faces, a second creature, or clearly readable words or logos. The creature should not have any humanoid features.'"
+    },
+    {
+      "id": "riverbank-13",
+      "name": "perch-ambusher",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 155,
+      "image_sha256": "095a6cfc80924be16b435841709b6d6ec998839e15d72c5d6282114d143e47af",
+      "reasons": [
+        "The 'tall eye stalks' are present, but are very small and don't read clearly as eyes. They appear more like fins or decorative features.",
+        "The creature, while not a *recognisable* real species, is very dinosaur-like and lacks sufficient alien/invented features to be truly convincing as a new species."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual features for the creature, and specifically request larger, more prominent eye stalks that are clearly identifiable as eyes. For example: '...with large, prominent eye stalks extending upwards from its head.' Also, add a detail to make the creature less dinosaur-like, such as bioluminescent markings or unusual limb structure."
+    },
+    {
+      "id": "riverbank-15",
+      "name": "water-glider",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "f300cb3c1bdc0ca6cc4edcb4d987bbd8abb6bf60a5299e34323e223372991d23",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "riverbank-14",
+      "name": "reed-parasite",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 117,
+      "image_sha256": "08e798d0edc4364fb46d0831528df6ea7427e24df523680dea12ee73f7d88742",
+      "reasons": [
+        "The 'sucker mouth' is not clearly visible; it's just a rounded head. It needs to be more distinct as a sucking apparatus.",
+        "The creature is somewhat reminiscent of a caterpillar, making it less convincingly 'invented'."
+      ],
+      "fix": "Revise the prompt to specifically request a more defined, obvious sucker-like mouth. Add details to the creature's anatomy to make it less caterpillar-like, perhaps adding more limbs, unusual body segments, or distinct features like spines or plates."
+    },
+    {
+      "id": "riverbank-17",
+      "name": "echo-hunter",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "7fc5ba783123ad8eecbd81c82139bbdf12b13fe4d92e5a9b3e70030dbceed688",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "riverbank-16",
+      "name": "bubble-diver",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 150,
+      "image_sha256": "f89cc209bcbc94fd8b963db5f6ff7b23f27e12479fc9c6dcc0e4506c28e70092",
+      "reasons": [
+        "The creature appears to be wearing a diving suit or mechanical exoskeleton rather than being a naturally evolved creature.",
+        "The 'silver air dome' is integrated into the suit and doesn't read as a natural part of the creature's anatomy.",
+        "The background is too simple and doesn't suggest a natural habitat for the creature."
+      ],
+      "fix": "Revise the prompt to emphasize a biological, rather than mechanical, appearance for the creature. Specifically request features that suggest natural evolution, and a more clearly defined 'air dome' that is part of the creature's body, not a suit. Add 'in its natural habitat' to the prompt to encourage a more detailed background."
+    },
+    {
+      "id": "riverbank-18",
+      "name": "drift-scavenger",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "c1a4cf67da015a148260cf3eb81b31d7b9174078dc9da7e6805307f0cb06fc52",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "riverbank-20",
+      "name": "shoal-swimmer",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "4a322e84dc6a74a36814c8f55a2ae55e7bdd382430eb71fc0e22440e07916b57",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "riverbank-19",
+      "name": "foam-nester",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 167,
+      "image_sha256": "845e028c89fdb0a876fab89492ac6788e8c1a56ea98d26b8d67dc5763bf6ce02",
+      "reasons": [
+        "The 'glowing throat sac' is not clearly visible. It's present as a lighter patch, but doesn't read as 'glowing'.",
+        "The creature, while invented, is very simple and doesn't feel fully realised as a species. It's a bit too close to a seal or manatee in overall form."
+      ],
+      "fix": "Refine the prompt to emphasize a more dramatic and clearly glowing throat sac. Add details to the creature's anatomy to make it feel less like a modified real animal - perhaps unusual limbs, skin texture, or sensory organs. For example: 'Field-guide plate of an invented creature with a large, bioluminescent throat sac that pulses with light. The creature has six legs and iridescent scales.'"
+    },
+    {
+      "id": "riverbank-22",
+      "name": "gravel-raider",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-22/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "2d7328f61595d89a0bee5ec267187fce418eaf82a32b20f47740fab11d7ff298",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "riverbank-21",
+      "name": "mud-hopper",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 139,
+      "image_sha256": "ea06a5ba2de92f737e4b32916896a41acad1d61f1735a9623cdf648aaa365a4c",
+      "reasons": [
+        "The creature is *too* similar to a grasshopper, making it not convincingly 'invented'. It lacks enough unique features to feel like a new species.",
+        "While toes are visible, they don't read as 'splayed' - they are quite narrow and pointed."
+      ],
+      "fix": "Revise the prompt to request a creature with more unusual body proportions and features, and specifically ask for toes that are clearly spread apart and wider than typical insect feet. For example: 'an invented creature with six legs, a segmented body, and large, splayed toes, resembling a cross between a reptile and an insect.'"
+    },
+    {
+      "id": "riverbank-24",
+      "name": "case-builder",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-24/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "d444681740b87f6e7e60d19b8f6d99b7be026e3c9c1e30709c5865db6ed42aaf",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "riverbank-23",
+      "name": "driftwood-nibbler",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 171,
+      "image_sha256": "8ce39cd4090489ddf78eeb3b4b9b1c62c6733ef007126219805648a7deca7df8",
+      "reasons": [
+        "The 'saw jaws' are not clearly visible; they are obscured by the creature's fur and appear more like a mouth than saw-like structures.",
+        "While the creature is invented, it strongly resembles a pangolin or armadillo in overall form, reducing believability as a truly novel species."
+      ],
+      "fix": "Revise the prompt to emphasize more prominent, clearly defined 'saw jaws' \u2013 perhaps with visible teeth or serrated edges. Also, request a more unusual body plan, specifying features that differentiate it from existing animals (e.g., 'insect-like legs', 'multiple eyes', 'a segmented body'). For example: 'Field-guide plate of an invented creature with prominent, saw-like jaws and insect-like legs, for world-building...'"
+    },
+    {
+      "id": "riverbank-25",
+      "name": "mud-wallow",
+      "job_id": "aijob-e00zkpjpeqwdj7p0sz",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-05-resume/cards/riverbank-25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 181,
+      "image_sha256": "420469c8269fef599a3f82ce0194abbde4d73dd5fee9032eece2966797670d9b",
+      "reasons": [
+        "The 'drooping cheek flaps' are very subtle and could be interpreted as just part of the overall form. They need to be more distinct.",
+        "The creature is very abstract and doesn't read strongly as a believable animal form. It's more of a shape than a creature.",
+        "The illustration style is very painterly and lacks detail, making it hard to assess the creature's anatomy."
+      ],
+      "fix": "Revise the prompt to emphasize more defined anatomy and clearer 'drooping cheek flaps'. Add details like texture, eyes, or other features to make the creature more recognizable as a living being. Consider adding 'detailed anatomy' and 'visible eyes' to the 'Must show' list. Also, specify a more animalistic form, e.g., 'quadrupedal creature' or 'flying creature'."
+    },
+    {
+      "id": "leaf-litter-03",
+      "name": "litter-tunneller",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 27,
+      "image_sha256": "76996c260f3e29add2db6a0b25cc8938478a3cf431108eab7fd9fd616dc18bd7",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. No changes needed."
+    },
+    {
+      "id": "leaf-litter-04",
+      "name": "carrion-slicer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "fa17270dd34f06cd8ddf0907e3fe337cc0ff343cc6e39796ae209488ec247155",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-02",
+      "name": "spore-sifter",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 64,
+      "image_sha256": "0b58104f3c305cd4c9324f0c27c5987e8d5816ded520b4df149cf943abc8555f",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. It depicts a single, invented creature with most of its body visible and a clearly defined fringed mouth fan. It does not include people, human faces, a second creature, or readable text/logos."
+    },
+    {
+      "id": "leaf-litter-01",
+      "name": "litter-shredder",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 62,
+      "image_sha256": "9d2cf89ca6371aae2d1a82a828c3257f3d6dda855bfc806e6bb9e49bcd6a6332",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. It depicts a single, invented creature with most of its body visible and clearly shows cutting jaw plates. It does not include people, human faces, a second creature, or readable text/logos."
+    },
+    {
+      "id": "leaf-litter-05",
+      "name": "dew-cupper",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "8c01e874b937eec67799357ed7089f5bc84335272e20048d9f5fac392d511539",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "leaf-litter-06",
+      "name": "floor-pollinator",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 104,
+      "image_sha256": "ed40c0a9fc26c71d437d09657ad8f647a52ba7e240222dd8fce487907ad6adfc",
+      "reasons": [
+        "The antennae are not 'plumed' - they are simple and thread-like.",
+        "The creature is *very* similar to a wasp, making it less convincingly 'invented'."
+      ],
+      "fix": "Revise the prompt to specifically request 'large, feathery or branched antennae' and to emphasize a more alien or unusual body plan, avoiding strong resemblances to known insects. Perhaps specify a number of limbs or a unique body covering."
+    },
+    {
+      "id": "leaf-litter-07",
+      "name": "seed-cracker",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-07/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "18dfbd5fae09f1d904cf59db2354891632dbe315a38d17e68b09a5896f61ea52",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-09",
+      "name": "spore-cultivator",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 62,
+      "image_sha256": "d2c1f9132de5150e0ed0acdf8317dec7b635a0618ba52234d85ccde1dd2334ab",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. It depicts a single, invented creature with most of its body visible and a clear dorsal spore pouch. It does not contain people, human faces, a second creature, or readable words/logos."
+    },
+    {
+      "id": "leaf-litter-08",
+      "name": "moss-grazer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 132,
+      "image_sha256": "f67af0df70e3480404beafa20e81fecb52aa2acc46d29ea0a85bba3d37c74737",
+      "reasons": [
+        "The 'rasp mouth disc' is not clearly visible; it's just a rounded head. It needs to be more distinct and resemble a rasping or circular mouth structure.",
+        "While the creature is invented, it strongly resembles a velvet worm, making it less convincingly 'new'."
+      ],
+      "fix": "Revise the prompt to emphasize a more unusual mouth structure, specifically requesting a clearly defined 'rasp mouth disc' with visible rasping elements. Also, add details to the creature's body to differentiate it further from known species, perhaps adding limbs, unusual textures, or unique appendages."
+    },
+    {
+      "id": "leaf-litter-10",
+      "name": "litter-hitcher",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 134,
+      "image_sha256": "f44db711b30ec830180783d560b2c0711232616369b54c87b6dac8cb7f08f9aa",
+      "reasons": [
+        "The 'gripping tail claw' is represented by root-like structures, which don't read as a claw. It's more plant-like than animalistic.",
+        "While the creature is invented, the overall form is too abstract and doesn't clearly show 'most of its body'. The central mass obscures much of the lower portion."
+      ],
+      "fix": "Revise the prompt to specifically request a more defined animalistic tail with visible claws. Also, ask for a creature with a more clearly defined body structure, perhaps with a more elongated or segmented form to show more of its body."
+    },
+    {
+      "id": "leaf-litter-11",
+      "name": "litter-swarm",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "7bfcc6abe7b092ad2f53ade639c95e5eb85e2b5df1e0b69432c8a20372c7dfa5",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-12",
+      "name": "leaf-drifter",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 147,
+      "image_sha256": "2e3c6bb4448b80889257c1c4c4f72f3e8f542e4cb4cad62103d5675cdc40b54a",
+      "reasons": [
+        "The creature is humanoid and too closely resembles a person, failing the 'not a recognisable real species' requirement.",
+        "The 'leaf-shaped flank fins' are a single large leaf the creature is *on*, not fins *attached to* the creature.",
+        "There is a signature visible in the bottom right corner, which could be considered a logo."
+      ],
+      "fix": "Revise the prompt to emphasize a non-humanoid creature with fins clearly attached to its body. Add 'no signatures' to the 'Must not show' list. For example: 'Must not show: people or human faces, a second creature, clearly readable words or logos, signatures.'"
+    },
+    {
+      "id": "leaf-litter-15",
+      "name": "log-climber",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "731c8b8c4336534e9ff68e6f6686ed663aff6c3bfd20cb6284fafed650399159",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "leaf-litter-16",
+      "name": "pool-skater",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "e77a32f1ba59f89f12f884c5984747a113b8aa66e53ac8016f44998e1984dfba",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-14",
+      "name": "litter-springer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 151,
+      "image_sha256": "44b242cdfb3588afb3a73ed5377136773041541a6e401374b78d9cca73a053ca",
+      "reasons": [
+        "The creature is too similar to a real species (a dog). It doesn't read as convincingly invented.",
+        "The legs do not read as 'coiled springs'. They are simply dog legs."
+      ],
+      "fix": "Rewrite the prompt to emphasize a more alien or unusual body plan. Specifically request features that differentiate it from known animals, and describe the 'coiled spring' legs in more detail (e.g., visible coils, metallic appearance, unusual articulation). For example: 'A field-guide plate of a bizarre, invented creature. It has a segmented body, six limbs, and legs that visibly resemble coiled metal springs. The creature should not resemble any known Earth animal.'"
+    },
+    {
+      "id": "leaf-litter-13",
+      "name": "litter-roller",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 166,
+      "image_sha256": "7a2b1fc2f8440879cef52fb9dc20e6705e16e6219ce834127548ec973eb56321",
+      "reasons": [
+        "The 'hinged back plates' are not clearly visible; the segmented appearance could be interpreted as simple texture rather than articulated plates.",
+        "The creature, while invented, leans heavily into a mechanical/robotic aesthetic, making it less believable as a biological organism. It doesn't read as a natural species.",
+        "The background includes what appears to be handwriting, which violates the 'Must not show clearly readable words' requirement."
+      ],
+      "fix": "Revise the prompt to emphasize a more organic appearance for the creature, specifically requesting 'biological hinged plates' or 'segmented carapace'. Add 'natural environment' to the prompt to discourage the sketchbook/handwriting aesthetic.  Consider adding details like skin texture, eyes, or other biological features to enhance believability."
+    },
+    {
+      "id": "leaf-litter-17",
+      "name": "sap-sipper",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "0ab9a1d4acd74f478510cdf5ef67e103c64e7f6d0bc8a4e13e9ac2db42cc00ae",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-20",
+      "name": "silk-snarer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "e0271791a58ca8e6f8a1702a8c455d3418dbc3200c439d7c2e4f556def541569",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "leaf-litter-18",
+      "name": "echo-hunter",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-18/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 115,
+      "image_sha256": "3663634dac23a0ba777279d3a0c21ece2fef93bcd09db1e219e15756167d970a",
+      "reasons": [
+        "There are clearly readable words/text in the top right corner of the image.",
+        "While the creature is invented, the overall form is *very* humanoid, making believability as a truly alien species questionable."
+      ],
+      "fix": "Revise the prompt to explicitly state 'avoid humanoid forms' and 'no text or markings'. Also, emphasize the need for the 'twin ear funnels' to be more prominent and integrated into the creature's design, rather than appearing as a separate inset image."
+    },
+    {
+      "id": "leaf-litter-21",
+      "name": "gall-inducer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 154,
+      "image_sha256": "fe017fc97ea79568cf4ffd30b545bb5ae2c8fff6f44580e6666b90db78bdc75a",
+      "reasons": [
+        "The 'drill ovipositor' is not clearly visible or identifiable. It's a small, indistinct feature at the end of the abdomen and doesn't read strongly as a drilling tool.",
+        "The creature, while not a *direct* copy of a real species, is very insect-like and lacks a truly alien or invented quality. It feels like a beetle with minor modifications."
+      ],
+      "fix": "Revise the prompt to emphasize a more distinct and prominent drill-like ovipositor.  Add 'highly unusual anatomy' or 'clearly alien' to the prompt to encourage a less Earth-based creature design.  Specifically request a more exaggerated or unique ovipositor shape and placement."
+    },
+    {
+      "id": "leaf-litter-22",
+      "name": "fall-gleaner",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 104,
+      "image_sha256": "e381e525bd8378be0a76193904dbe3cabe4df046a8e8be5d26210951b9a7ed03",
+      "reasons": [
+        "There are clearly readable words/text in the top right corner of the image, violating the 'Must not show' condition.",
+        "The 'streamer feelers' are very subtle and could be misinterpreted as part of the creature's body rather than distinct feelers."
+      ],
+      "fix": "Regenerate the image, ensuring no readable text or logos are present. Emphasize the streamer feelers to make them more clearly distinguishable as separate appendages."
+    },
+    {
+      "id": "leaf-litter-19",
+      "name": "litter-masker",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 147,
+      "image_sha256": "31b302a94f24580d4b1c9b61294e39a1f02601999a21d34c472d5e2490573811",
+      "reasons": [
+        "There are clearly readable words and text present in the image, violating the 'Must not show' condition.",
+        "The 'ragged back cloak' is present, but it's very uniform and doesn't read as 'ragged' - it looks more like a smooth, draped garment."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' and to emphasize a more tattered, uneven appearance for the back cloak. For example: 'Field-guide plate of an invented creature... Must show: ...with a clearly ragged and tattered back cloak. Must not show: ...clearly readable words or logos, or any text at all.'"
+    },
+    {
+      "id": "leaf-litter-23",
+      "name": "leaf-swimmer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-23/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "b9797e13470ab48c2162759f2d05f202517f6476d5fc77803bac190f69112463",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "leaf-litter-24",
+      "name": "dusk-singer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 121,
+      "image_sha256": "ce7efec24229fbd87ff763b52bcb4ef618cd4f92326a36d94461060fe6fee21b",
+      "reasons": [
+        "The text in the top right corner is clearly readable and appears to be notes or a label, violating the 'Must not show' condition.",
+        "While the creature is invented, it strongly resembles a bird and the 'throat sac' is not clearly defined or prominent."
+      ],
+      "fix": "Regenerate the image, ensuring no readable text or logos are present. Emphasize a more unique anatomical feature that could be interpreted as a throat sac, and move away from a bird-like base design to make the creature feel more alien."
+    },
+    {
+      "id": "leaf-litter-25",
+      "name": "thread-grazer",
+      "job_id": "aijob-e00rbvcr8q8at5cjv1",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-06/cards/leaf-litter-25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 127,
+      "image_sha256": "a4d2200b788ad056aa7f07f8c096f6b8ad20559bb92bb489ec46ab2112a753ba",
+      "reasons": [
+        "The 'sieve snout' is not clearly visible. It's difficult to interpret any part of the creature's head as a sieve-like structure.",
+        "The writing in the top right corner is clearly readable, violating the 'Must not show' condition."
+      ],
+      "fix": "Revise the prompt to emphasize a more prominent and clearly defined 'sieve snout' on the creature. Add 'no writing' to the 'Must not show' list to be more explicit. Consider adding 'field guide style illustration' to the prompt to reinforce the desired aesthetic."
+    },
+    {
+      "id": "soil-01",
+      "name": "mouth-gleaner",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "700522826050224dc5f0ca68883473a70feb1911d0d27128a0397e0cc837adc5",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "soil-03",
+      "name": "clay-grazer",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-03/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "0943b3d240f3f14277047067a9a878cdfd976c5145e5a873603c936eec58df8e",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "soil-02",
+      "name": "dew-gatherer",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 59,
+      "image_sha256": "8c84c410f1febf2e05a85424f6497ae7e5393378637ec170f0fde102f2290037",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. The creature is invented, most of its body is visible, and it has condenser fins. There are no people, human faces, a second creature, or readable words/logos."
+    },
+    {
+      "id": "soil-04",
+      "name": "seed-cracker",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 146,
+      "image_sha256": "13428fec96f1e295b6bf5f6d34f792194e5cdffc29cd2dac932d48a35ef93ffe",
+      "reasons": [
+        "The image depicts an object resembling a large pot or urn, not a creature.",
+        "While there's a hole that *could* be interpreted as a mouth, it doesn't read as 'thick jaw plates' in a biological sense.",
+        "The object is not a believable illustration of a new species."
+      ],
+      "fix": "Revise the prompt to specifically request a biological form, and emphasize features that would clearly define it as a living creature. For example: 'A large, quadrupedal creature with a heavily armored head and thick, bony jaw plates. It should appear reptilian or insectoid, and have visible limbs and a defined body structure.'"
+    },
+    {
+      "id": "soil-05",
+      "name": "soil-swarm",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-05/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 144,
+      "image_sha256": "18e541a2d3e9ac0d30b5956193f1799ba7d2f46a9ce1b9f651878a5509b0276e",
+      "reasons": [
+        "The creature depicted is a recognizable real species (a dog). It is not invented.",
+        "The creature does not have 'folded spring legs'.",
+        "Most of the body is visible, but it's the body of a dog, not an invented creature."
+      ],
+      "fix": "Rewrite the prompt to explicitly request a non-mammalian, alien, or fantastical creature. Add details to the prompt about the desired leg structure, such as 'insect-like legs that appear coiled like springs' or 'legs with visible joints and a spring-like mechanism'. Emphasize the need for a completely original design, not a variation of an existing animal."
+    },
+    {
+      "id": "soil-08",
+      "name": "brood-hijacker",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 48,
+      "image_sha256": "2dd93993fd8a314df5ce1f08b25a4fad2a99e914372e92a5ae19a29a8fed1b44",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. It depicts a single, invented creature with a visible needle-like ovipositor, and does not include any prohibited elements."
+    },
+    {
+      "id": "soil-07",
+      "name": "nest-raider",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 129,
+      "image_sha256": "a560742f5afa6469bcfbbce240f5892df3ba8eb396e92ab277597b4f29f19a38",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very humanoid and reads strongly as a distorted person, rather than a wholly invented creature. The face is too human-like.",
+        "There is a signature visible in the bottom right corner, which reads as a logo."
+      ],
+      "fix": "Revise the prompt to emphasize a non-humanoid creature. Specifically request features that deviate significantly from human anatomy (e.g., insectoid limbs, avian features, unusual body plan). Add 'no signatures' to the 'Must not show' list."
+    },
+    {
+      "id": "soil-06",
+      "name": "wall-clinger",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 154,
+      "image_sha256": "03d0b8b5833328d5904651e05e1756b88e3b033b949e0b9e04d9772628db8981",
+      "reasons": [
+        "The creature is partially obscured by a translucent sac, making it difficult to see 'most of its body'.",
+        "While there are rounded structures at the ends of the appendages, they don't clearly read as 'sucker toe pads' - they appear more like clustered growths.",
+        "The surrounding structure resembles a plant more than a natural environment for an animal."
+      ],
+      "fix": "Revise the prompt to request a creature fully visible in a natural environment, and emphasize the need for clearly defined, round sucker pads on its feet. For example: 'Field-guide plate of an invented creature in a forest setting. The creature should be fully visible, with clearly defined round sucker pads on its feet.'"
+    },
+    {
+      "id": "soil-09",
+      "name": "root-hunter",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-09/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 141,
+      "image_sha256": "3ed6cf4656916e3133e2a4cb3e39ea444a55d267f1b132e158a6ab51718e106e",
+      "reasons": [
+        "The fore-claws are not clearly 'hooked'. They appear more like standard claws than having a distinct hook shape.",
+        "The creature, while not a *recognisable* real species, is very reminiscent of a monitor lizard. It lacks enough unique features to feel truly invented."
+      ],
+      "fix": "Revise the prompt to specifically request more exaggerated, hooked claws. Add details to the prompt to push the creature further away from existing reptile archetypes - perhaps requesting features like bioluminescence, unusual skin texture, or a different limb structure. For example: '...with large, clearly hooked fore-claws and bioluminescent stripes.'"
+    },
+    {
+      "id": "soil-10",
+      "name": "root-tapper",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 135,
+      "image_sha256": "e9e258f31bef6f294a2b5051c6c51b50d27fefffd1cd3d0fa04f4fa2594e0e90",
+      "reasons": [
+        "There are clearly readable words and what appears to be a logo on the right side of the image, violating the 'Must not show' condition.",
+        "While the creature is invented, its design leans heavily into mechanical/steampunk aesthetics, potentially making it less believable as a naturally evolved species."
+      ],
+      "fix": "Regenerate the image, ensuring no readable text or logos are present.  Adjust the prompt to emphasize a more organic or alien biology for the creature's design, moving away from mechanical elements. For example, add 'bioluminescent' or 'gelatinous' to the prompt."
+    },
+    {
+      "id": "soil-11",
+      "name": "root-pollinator",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-11/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 108,
+      "image_sha256": "f707eea68ecb743315f89cd42ead9a717a5fda657c713167df6bf9e2615ebe24",
+      "reasons": [
+        "The antennae do not read as feathered.",
+        "The creature is too insect-like and therefore recognisable as a real species (a wasp or bee). It lacks sufficient unique features to be convincingly invented."
+      ],
+      "fix": "Rewrite the prompt to emphasize more unusual features for the creature, and specifically request antennae that are clearly feathered or plume-like. Add details to the prompt to move the creature away from insect archetypes - perhaps suggest mammalian or reptilian influences in its anatomy."
+    },
+    {
+      "id": "soil-12",
+      "name": "fungus-farmer",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 125,
+      "image_sha256": "704418fbf8d6916c60f5a2971c8a37c64422a04593a7350335d210f5267ccfc4",
+      "reasons": [
+        "The illustration shows two creatures, not one.",
+        "The creatures strongly resemble mushrooms, making them less convincingly 'invented'.",
+        "The 'ridged dome shell' is present, but is more of a rounded cap than a distinct shell."
+      ],
+      "fix": "Revise the prompt to explicitly request a non-fungal creature with a more pronounced, clearly defined ridged dome shell. Specify a body plan that is not mushroom-like (e.g., insectoid, reptilian, mammalian) and emphasize the need for only one creature in the image."
+    },
+    {
+      "id": "soil-14",
+      "name": "vibration-listener",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 113,
+      "image_sha256": "a3d1c97e746555670864bf8e4fce29357c606c7511eea8198fce6f60a2b3bbe6",
+      "reasons": [
+        "Only the legs and a portion of the body are visible, not 'most of its body'.",
+        "The writing on the image, while small, is 'clearly readable words' and violates the 'Must not show' rule."
+      ],
+      "fix": "Revise the prompt to specify a wider view of the creature, showing more than just the legs and a small portion of the body. Add 'no text' to the 'Must not show' section to explicitly prohibit any writing on the image."
+    },
+    {
+      "id": "soil-15",
+      "name": "loam-swimmer",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-15/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 161,
+      "image_sha256": "f7bbeb3a719606e0e8c60926bd7a7f824be2dfc76488d0e436981d2b724c2855",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very eel-like and doesn't feel sufficiently 'invented'. It lacks unique features to make it truly alien or novel.",
+        "The 'fin back ridge' is very subtle and could be interpreted as just shading or natural body contours. It needs to be more pronounced and clearly defined as a fin-like structure."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual features for the creature. Specifically request features that deviate significantly from known aquatic life (e.g., bioluminescent patches, unusual limb arrangements, asymmetrical features). Also, explicitly ask for a more prominent and clearly defined dorsal fin or ridge, perhaps with a specific shape or texture."
+    },
+    {
+      "id": "soil-13",
+      "name": "tunnel-drummer",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 215,
+      "image_sha256": "bdccd4d82f902027af399b211cabae56614a90677bb3f2b4419c3fb1cd21152c",
+      "reasons": [
+        "The creature is interacting with a human-made object (a drum kit), which doesn't fit the 'field-guide plate of an invented creature' brief.",
+        "The 'drum tail pad' is actually a drum, not a part of the creature's anatomy.",
+        "The creature's pose and interaction with the drum kit imply a level of intelligence and behavior not expected from a purely biological field guide illustration."
+      ],
+      "fix": "Revise the prompt to explicitly state the creature should be in a natural pose, not interacting with human objects. Clarify that the 'drum tail pad' should be an anatomical feature of the creature, not an external object. For example: 'Field-guide plate of an invented creature, showing it in its natural habitat. Must show: one invented creature, most of its body visible, with a fleshy pad at the end of its tail that resembles a drum. Must not show: people or human faces, a second creature, or clearly readable words or logos.'"
+    },
+    {
+      "id": "soil-16",
+      "name": "chamber-sculptor",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-16/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 156,
+      "image_sha256": "af3b68b742e1c908a32cca06396d84f0a6dd5f64b60689a92585bde7a5b446a7",
+      "reasons": [
+        "The creature appears to be largely mechanical, not organic. It doesn't read as a believable new species.",
+        "The 'trowel lower jaw' is not clearly visible or interpretable.",
+        "There are clearly readable words/text on the boxes and on the creature itself.",
+        "The creature is not fully visible - only a portion of its body is shown."
+      ],
+      "fix": "Revise the prompt to emphasize an organic, biological creature. Add 'organic' and 'biological' to the prompt. Specify that the creature should be shown in a natural environment, and that the 'trowel jaw' should be a prominent feature. Add 'no text' to the 'must not show' section."
+    },
+    {
+      "id": "soil-17",
+      "name": "skin-parasite",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 61,
+      "image_sha256": "dc8aa0157ec5c78b1b5c918cdfac1848f55a43aca954871347d739c41c9c8f8d",
+      "reasons": [],
+      "fix": "The image meets all requirements. The creature is invented, most of its body is visible, and it has a toothed mouth ring. There are no people, human faces, second creatures, or readable text/logos."
+    },
+    {
+      "id": "soil-18",
+      "name": "glow-signaler",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "c03b22c2cdf0fb45ab6b6c64b654a413e4665f7ddddab94ea4e9d64c2a184d82",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "soil-19",
+      "name": "air-snorkeler",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "a4909e8d06e91978a7daa19f53d5a463112b7e86f60b62edf5ccc259907740c7",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "soil-20",
+      "name": "pool-angler",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "cc444fee9a6d20d99d80baf1ffeb1b6cde5a41657e45d2fd1fbceecf46efd4a1",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "soil-22",
+      "name": "aquifer-diver",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 175,
+      "image_sha256": "7b5fe0e9b248c76f183780aa6cccfd71345939499bd9121b8965af40ea8ce602",
+      "reasons": [
+        "The creature is too humanoid and therefore recognisable as a real species (specifically, a merman). It doesn't read as convincingly invented.",
+        "While there are features that *could* be interpreted as sealing nose flaps, they are not prominent or clearly defined.",
+        "The style is too illustrative and lacks the 'field guide' aesthetic."
+      ],
+      "fix": "Rewrite the prompt to emphasize a more alien or non-humanoid creature. Add details to the prompt to specifically request more prominent and clearly defined nose flaps. Specify a field-guide style, perhaps 'vintage scientific illustration' or 'hand-drawn sketch with annotations'. For example: 'Vintage scientific illustration of a newly discovered aquatic creature, resembling a jellyfish-eel hybrid, with clearly visible sealing nose flaps. Field guide plate style, aged paper texture.'"
+    },
+    {
+      "id": "soil-23",
+      "name": "soil-eater",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 154,
+      "image_sha256": "8df7dccd2e800df30ce99db549cdf19fb3c52d6d85b551a0a286f57364291efa",
+      "reasons": [
+        "There are some illegible words/symbols at the bottom of the image, which violates the 'Must not show' condition.",
+        "While the creature is invented, the 'swollen gut pouch' is not particularly prominent or clearly defined. It's more of a general body shape than a distinct pouch."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text or markings' and to emphasize a more pronounced and clearly defined swollen gut pouch. For example: 'Field-guide plate of an invented creature... Must show: one invented creature... with a clearly visible and prominent swollen gut pouch. Must not show: people, human faces, a second creature, or any text or markings.'"
+    },
+    {
+      "id": "soil-24",
+      "name": "deep-scavenger",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-24/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "932963adce365518fb6d6cf7250a4c9ebf7ae22878d1e2af1ebabfcf35d5ad53",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    {
+      "id": "soil-21",
+      "name": "pool-sifter",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 170,
+      "image_sha256": "04fd0957571bc90157b38680120c8d0afe1b78cbe9f4e5a57d6b300a200abbbb",
+      "reasons": [
+        "The creature is hanging from a ceiling and appears more like a bizarre plant or decoration than an animal. It doesn't read as a creature with a body in the traditional sense.",
+        "While there's a fringed element, it doesn't read as a 'gill skirt' - it's more like decorative tassels.",
+        "The composition is unusual and doesn't feel like a field guide illustration. It's more artistic than informative."
+      ],
+      "fix": "Rewrite the prompt to emphasize a more animalistic form and a natural habitat. For example: 'Field-guide plate of an invented creature resembling a jellyfish or cephalopod, floating in a dark ocean. Show most of its body, with a clearly visible fringed gill skirt. Style of a detailed scientific illustration.'"
+    },
+    {
+      "id": "soil-25",
+      "name": "burrow-plugger",
+      "job_id": "aijob-e00cmqedbje7w1202t",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-07/cards/soil-25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 157,
+      "image_sha256": "ed4ba46b81106f368e644303470a2c3d4dbcf5ff591d6e76ad8195f8fd8348f8",
+      "reasons": [
+        "The image depicts a mechanical object resembling a pen or tool, not a creature.",
+        "While there is a 'hardened tail disc' element at the tip, the overall form is not organic or creature-like.",
+        "The image does not show a believable illustration of a new species."
+      ],
+      "fix": "Revise the prompt to explicitly request an organic, animalistic or fantastical creature. Add details about the creature's anatomy, such as limbs, eyes, or a discernible head. Emphasize that it should *not* resemble a manufactured object. For example: 'Illustration of a serpentine creature with a segmented body and a hardened, disc-shaped tail. The creature has iridescent scales and bioluminescent markings.'"
+    },
+    {
+      "id": "forest-trail-02",
+      "name": "glade-browser",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 27,
+      "image_sha256": "cfe083f8662a0f3f5b5173cd123131542a5ead28d658f48e380a79cf9f6ad175",
+      "reasons": [],
+      "fix": "The image meets all requirements. No changes needed."
+    },
+    {
+      "id": "forest-trail-01",
+      "name": "dust-grazer",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-01/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 127,
+      "image_sha256": "c1ede7c2dea1a28f00d41cd5c198397bbe9f7aef0da72db3cbcacb3bc8581d47",
+      "reasons": [
+        "The 'broad underlip' is not clearly visible. While there is a protrusion, it doesn't read strongly as a lip.",
+        "The creature, while invented, is very simple and lacks detail that would make it feel believable as a species. It's too smooth and lacks texture or features that suggest biology."
+      ],
+      "fix": "Revise the prompt to emphasize more biological detail and texture for the creature. Specifically request a more prominent and defined 'broad underlip' or mouth structure. Add 'detailed texture' and 'complex biology' to the prompt."
+    },
+    {
+      "id": "forest-trail-04",
+      "name": "dew-lapper",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-04/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 145,
+      "image_sha256": "00454756b0e8a69941feda89683d8a22f12f24c4d68c5939311956a78b529fb7",
+      "reasons": [
+        "The creature, while unusual, bears a strong resemblance to a heron. It needs to be more distinctly *invented*.",
+        "The 'sponge tongue' is not clearly visible or readable as such. It's just a dripping beak.",
+        "There's a small, unidentifiable mark in the top right corner that *could* be interpreted as a logo."
+      ],
+      "fix": "Revise the prompt to emphasize a more alien or fantastical creature design, moving further away from bird-like forms. Specifically request a clearly visible, porous or sponge-like texture on the tongue or a tongue-like appendage. Remove any potential logo-like elements."
+    },
+    {
+      "id": "forest-trail-03",
+      "name": "seed-cracker",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 191,
+      "image_sha256": "29cd6154bb30109a9c23a7bd66246c47f0e27ebdef8a6079c6c39c59529d8c6d",
+      "reasons": [
+        "The creature, while not a *direct* copy of a real species, is very bird-like and doesn't feel sufficiently 'invented'. It lacks unique features to make it clearly non-Earth based.",
+        "The underjaw is not clearly visible or reads as 'heavy'. It's a standard bird beak.",
+        "The illustration style is good, but the creature itself needs to be more alien or fantastical."
+      ],
+      "fix": "Revise the prompt to emphasize more unusual anatomical features. Specifically request features that would make the underjaw appear heavy (e.g., large muscles, bony protrusions). Add descriptors like 'insectoid', 'reptilian', or 'mammalian' influences to push it away from a simple bird analogue. For example: 'Invented creature, insectoid and reptilian influences, with a heavy, muscular underjaw, most of its body visible.'"
+    },
+    {
+      "id": "forest-trail-05",
+      "name": "air-filterer",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 66,
+      "image_sha256": "cca90f30077a728a8591d38c02e81c000138fa2106de4b814bc27b8125861781",
+      "reasons": [],
+      "fix": "The illustration meets all requirements. It depicts a single, invented creature with most of its body visible, including a clear 'mouth basket' structure. It does not contain any people, human faces, a second creature, or readable text/logos."
+    },
+    {
+      "id": "forest-trail-06",
+      "name": "puddle-filterer",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 146,
+      "image_sha256": "04fb6f302c440b92187ffa48c6ac17942d31897e514a8d627a90f5726697c17b",
+      "reasons": [
+        "The image depicts an object resembling a bowl with a hole, rather than a creature. It lacks any discernible body beyond this shape.",
+        "While it has a funnel-like opening, it doesn't read as a 'mouth' on a creature.",
+        "The image doesn't show 'most of its body visible' as it's just a single shape."
+      ],
+      "fix": "Rewrite the prompt to be more specific about the creature's form. For example: 'Illustration of a slug-like creature with a large, funnel-shaped mouth. The creature should be mostly visible, showing its body and any unique features. Style: field guide illustration.'"
+    },
+    {
+      "id": "forest-trail-07",
+      "name": "trail-ambusher",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 150,
+      "image_sha256": "4f21784c36badd37b9c97d3eaad18be70f6cd20978c96bc63c5baf3aa87c346b",
+      "reasons": [
+        "The creature, while invented, strongly resembles a spider. It needs to be more distinct from known species.",
+        "The 'coiled neck' is not clearly visible; the body shape is more rounded than suggesting a neck that could coil.",
+        "There is a second, smaller creature visible in the foreground."
+      ],
+      "fix": "Revise the prompt to specify features that differentiate the creature from spiders (e.g., 'insectoid body with mammalian features', 'scaled hide', 'bioluminescent markings'). Emphasize the neck structure by requesting a longer, more flexible neck that is partially coiled or capable of coiling. Explicitly state 'only one creature' in the prompt."
+    },
+    {
+      "id": "forest-trail-09",
+      "name": "bloom-mimic",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "c191e31126135c6798eefe343b5da574fe7ed2034d1abc60dff849f40bf458ca",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "forest-trail-08",
+      "name": "lure-hunter",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-08/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 162,
+      "image_sha256": "70b86dc55aa33361e2d109c9975e16c36e03e7762bc17c60752a47d3b226127e",
+      "reasons": [
+        "The image shows a creature that is humanoid in form, and therefore recognisable as a variation of a real species (human).",
+        "The 'glowing snout lure' is not clearly visible; it's a light at the end of a fishing rod, not part of the creature's anatomy.",
+        "The image contains a humanoid figure, which is explicitly forbidden in 'Must not show'."
+      ],
+      "fix": "Rewrite the prompt to emphasize a non-humanoid creature with a clearly defined glowing lure as part of its body. For example: 'Illustration of a bioluminescent deep-sea creature, resembling a jellyfish or anglerfish, with a prominent glowing lure extending from its head. Show most of its body. Field-guide style.'"
+    },
+    {
+      "id": "forest-trail-10",
+      "name": "pounce-hunter",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 127,
+      "image_sha256": "14c8313ff4691c13f502847a22589efc17597f45b8e063a9f2b309e1196a09b7",
+      "reasons": [
+        "The claws are not clearly readable as 'blade claws'. They appear more like standard bird talons.",
+        "While the creature is invented, it is *very* bird-like and doesn't feel distinct enough as a new species. It's too close to a recognisable avian form."
+      ],
+      "fix": "Revise the prompt to specifically request more exaggerated or unusual features to differentiate the creature from existing birds. Also, emphasize the 'blade claw' aspect, perhaps requesting 'long, curved, blade-like claws' or 'claws resembling curved daggers'."
+    },
+    {
+      "id": "forest-trail-11",
+      "name": "clearing-glider",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "e621481322902b52dfca3bfea063fd72332de0117774201e3590f14ba0a284e6",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "forest-trail-15",
+      "name": "dust-swimmer",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "f7bd006d969ef1e1d1c7fd382d27f690c18f7fdf11c3b41dc7c0d1ef213272df",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "forest-trail-12",
+      "name": "thermal-drifter",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-12/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 100,
+      "image_sha256": "99f00b1518deb3c5bfb2268a639402df2926fae0f1991360e16fbc6f43268406",
+      "reasons": [
+        "The image shows a feather, not a creature.",
+        "No creature is visible, invented or otherwise.",
+        "There is no body visible.",
+        "There is no silk tail plume as it's a feather."
+      ],
+      "fix": "Revise the prompt to explicitly request a full creature illustration. For example: 'Illustration of a fantastical creature resembling a large insect with a flowing silk tail plume, in the style of a field guide plate.'"
+    },
+    {
+      "id": "forest-trail-14",
+      "name": "trail-roller",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 156,
+      "image_sha256": "7519378be0d8cd3c1d76af032018a93ad3a0e8c96fd62b83d127508c3a892447",
+      "reasons": [
+        "The image depicts a wooden barrel with wheels, which is a recognisable man-made object, not an invented creature.",
+        "There is no indication of a 'rimmed shell' as a biological feature.",
+        "The image does not show a creature, but an object."
+      ],
+      "fix": "Revise the prompt to explicitly request a biological creature with fantastical features. Specify details about the creature's anatomy, including the 'rimmed shell' (e.g., 'a creature with a segmented body and a shell-like structure around its midsection'). Add details to make it clearly not a real-world animal or object. For example: 'a six-legged, bioluminescent creature with a crystalline shell'."
+    },
+    {
+      "id": "forest-trail-13",
+      "name": "clearing-sprinter",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 158,
+      "image_sha256": "d55f9f9a516f486431fcd0d305b2d4855be3c6547770dd9e98768ea5eaa3f9d8",
+      "reasons": [
+        "The creature is humanoid and very recognisably based on a human form, not an invented creature.",
+        "The creature is wearing shoes, which doesn't fit with a natural, invented species.",
+        "The 'swept nape crest' is more akin to a mohawk hairstyle than a natural crest."
+      ],
+      "fix": "Rewrite the prompt to emphasize a non-humanoid creature with a more organic and less styled 'swept nape crest'. Specify features that clearly differentiate it from any known animal or human. For example: 'a six-legged, scaled creature with a bioluminescent swept nape crest, resembling a fan of feathers'. Also, add 'no clothing or accessories' to the 'must not show' list."
+    },
+    {
+      "id": "forest-trail-16",
+      "name": "root-digger",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "3b86ce3ce6819218bcf6563e77dfcfeaa2036c59f88bb2ec15441758ad35f081",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "forest-trail-17",
+      "name": "stump-climber",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "f34695e6b26416d6981cb0b7d5ab9ccf3c49aaa7d0638031fd03577cbe4fcb7e",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "forest-trail-20",
+      "name": "dust-swarm-flier",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "9c759b30616445ce00336b1c4baa04208caa613f6a96eb8e6d532680f10b6702",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "forest-trail-19",
+      "name": "fur-hitchhiker",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 155,
+      "image_sha256": "13a4da7b10bce6d65636ecdbfae9f56ab7cc263ac3976d21686e1c14924644d0",
+      "reasons": [
+        "The image depicts an anchor, not a creature.",
+        "There is no visible 'anchor claw' as a part of a creature.",
+        "The image does not show 'most of its body' as it's an inanimate object.",
+        "The image does not depict an invented creature."
+      ],
+      "fix": "Revise the prompt to specifically request a biological creature, emphasizing features like limbs, a body, and a claw-like appendage. Add details to differentiate it from existing animals. For example: 'A field-guide plate of a six-legged, insect-like creature with a large, curved anchor-shaped claw on its forelegs. Show most of its body, including its wings and segmented abdomen.'"
+    },
+    {
+      "id": "forest-trail-18",
+      "name": "dung-recycler",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-18/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 106,
+      "image_sha256": "8dd343cf333a2cbe81d119b7fdbb512beae71e24e503c1f4429008aa0d313033",
+      "reasons": [
+        "The 'split brow horn' is present, but doesn't read clearly as 'split'. It's a single horn.",
+        "The creature, while invented, has strong beetle-like qualities which may not be ideal for a truly novel species."
+      ],
+      "fix": "Refine the prompt to specifically request a 'horn that is visibly split into two distinct parts'. Also, add 'avoid insectile features' to the prompt to encourage a more unique design."
+    },
+    {
+      "id": "forest-trail-21",
+      "name": "glow-signaller",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-21/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 133,
+      "image_sha256": "d479e2ad5f80c25a62b7f0d4f5eea4a74201a90d07acb7fbcefa8035493c3614",
+      "reasons": [
+        "The creature is clearly humanoid and recognizable as a person, not an invented species.",
+        "The 'glowing side lamps' are present, but appear as handheld objects rather than integrated into the creature's body.",
+        "The illustration depicts a human figure, which is explicitly prohibited."
+      ],
+      "fix": "Rewrite the prompt to emphasize a non-human creature with bioluminescent or integrated glowing features. For example: 'Illustration of a hexapedal, insectoid creature with glowing bioluminescent organs along its flanks, presented as a field-guide plate. The creature should be mostly visible in a natural environment.'"
+    },
+    {
+      "id": "forest-trail-22",
+      "name": "echo-mapper",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-22/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "400da6cb392e8e0599f71b3ff2bc1b9e67ae1224b6add6a064743ecd67c21f77",
+      "reasons": [],
+      "fix": "The illustration meets all requirements of the brief."
+    },
+    {
+      "id": "forest-trail-25",
+      "name": "clearing-titan",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-25/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 530,
+      "tokens_out": 26,
+      "image_sha256": "5b46e6d4ff16aab6f5c736d3ad07c689536a1b35be45a500ef46b3ead9df82f1",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "forest-trail-24",
+      "name": "stone-basker",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 117,
+      "image_sha256": "39baec27eb297c5e10cc0ddf8cf701427835a793e6651bfdad9b64a1f7c4a06e",
+      "reasons": [
+        "The image shows a cushion, not a creature.",
+        "There is no creature visible, invented or otherwise.",
+        "There is no indication of a 'back heat pad' as it's not a creature.",
+        "The image contains no living being."
+      ],
+      "fix": "Rewrite the prompt to specifically request a creature with biological features. For example: 'Illustration of a new species of reptile with a large, flat plate on its back that appears to radiate heat. The creature should be fully visible, in a natural habitat.'"
+    },
+    {
+      "id": "forest-trail-23",
+      "name": "bloom-crawler",
+      "job_id": "aijob-e00g3gpz1mbwqm0247",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-run3/group-08/cards/forest-trail-23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 156,
+      "image_sha256": "f4186918bdd998c3fbe58985a5e4e6cde6a32287c08095434164e8eff907ae03",
+      "reasons": [
+        "The creature, while not a *perfect* match to any real species, is very insect-like and resembles a bee too closely. It needs to be more distinctly invented.",
+        "The 'branching feelers' are very simple antennae and don't read as complex branching structures.",
+        "The illustration style is too clean and polished for a field guide plate - it lacks the slightly rough, observational quality expected."
+      ],
+      "fix": "Revise the prompt to emphasize a more alien or unusual body plan for the creature, requesting features that are clearly *not* found in Earth insects. Specifically ask for more complex, branching feelers. Add 'field guide illustration style, slightly rough, observational' to the prompt."
+    }
+  ]
+}
